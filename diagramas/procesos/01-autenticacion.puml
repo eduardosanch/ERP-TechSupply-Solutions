@@ -21,7 +21,7 @@ participant "LoginPage / AuthContext" as UI
 participant AuthController as API
 participant AuthService as Service
 participant JwtProvider as JWT
-database "H2 local" as DB
+database "PostgreSQL" as DB
 Usuario -> UI : usuario y contraseña
 UI -> API : POST /auth/login
 API -> Service : login(request, ip)

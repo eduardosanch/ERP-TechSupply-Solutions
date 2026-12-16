@@ -1,49 +1,26 @@
-# Plan y reporte de pruebas
+# Pruebas sobre PostgreSQL
 
-Fecha: **16 de diciembre de 2026**. Backend de Nexus con Spring Boot 3.4.4; pruebas ejecutadas en **Java 21**. Persistencia de integración: H2 en memoria, independiente del archivo utilizado por la demo.
+Fecha: 16 de diciembre de 2026. Java 21, Spring Boot 3.4.4 y **PostgreSQL 19.0 instalado localmente**. Las pruebas de integración ejecutan Flyway y Hibernate validate sobre esquemas aislados de `nexus_test`; no utilizan H2.
 
-## Resultado medido
+## Resultado
 
-- **118 tests ejecutados; 0 fallos, 0 errores, 0 omitidos.**
-- **73.91% de cobertura de líneas** (3,798 cubiertas de 5,139).
-- 69.50% de instrucciones y 47.65% de ramas; no se presenta el porcentaje de líneas como cobertura de decisiones.
-- React: compilación TypeScript y build Vite correctos.
-- UML: 43 fuentes renderizadas correctamente a SVG y PNG; inspección visual de clases, despliegue y secuencia del flujo nuevo.
-- Recorrido manual en navegador: login → pedido confirmado → despacho y factura → tablero actualizado.
+- **120 pruebas aprobadas**, 0 fallos, 0 errores y 0 omitidas.
+- Cobertura de líneas: **73.96%**; instrucciones: 69.48%; ramas: 47.65%.
+- Ensayo de transferencia H2 → PostgreSQL: **550 filas** verificadas por tabla, con commit único y archivo de origen conservado.
+- La instancia nativa se inicia mediante el script local; también se entrega Compose con PostgreSQL 17. La imagen Docker no se ejecutó en este equipo porque Docker no estaba iniciado.
 
-Evidencia versionable resumida: [pruebas-java.json](evidencia/pruebas-java.json). Reportes completos regenerables: `backend/target/surefire-reports` y `backend/target/site/jacoco/index.html`; se excluyen compilados y logs de Git.
+Evidencia: [pruebas-java.json](evidencia/pruebas-java.json). Reportes completos regenerables en `backend/target/surefire-reports` y `backend/target/site/jacoco`.
 
-## Casos de integración nuevos
+## Escenarios verificados
 
-| Prueba | Riesgo que verifica | Resultado |
-|---|---|---|
-| authenticacionYContextoLocal | API sin token y contexto con datos reales | Aprobada |
-| despachoFacturaReintentoNoDuplica | Doble salida/factura al repetir despacho | Aprobada |
-| falloContableRevierteDespachoCompleto | Stock/remisión persistidos aunque falla la factura | Aprobada |
-| claveOrdenIdempotenteYConflicto | Duplicación de una orden ante reintento compatible | Aprobada para recuperación; conflictos también tienen pruebas unitarias de servicio |
-| clienteSoloVeSuContextoYNoDespacha | Exposición de otros clientes y despacho no autorizado | Aprobada |
-| inventarioInicialYCuentasDisponibles | Datos locales insuficientes para operar | Aprobada |
-| consultasDeTodosLosModulosYReportesSinErrores | Incompatibilidades JDBC/SQL con H2 | Aprobada; recorre 23 consultas |
-| exportacionesPdfYCsvValidas | Dependencia PDF ausente o respuesta inválida | Aprobada; encabezado PDF y descarga CSV |
-| compraRecepcionIdempotenteYCxp | Recepción repetida y stock duplicado | Aprobada; alta, aprobación, OC y recepción sobre H2 |
-| nominaCalculadaConfirmadaYPagadaEnDatosLocales | Nómina que no puede operar en local o pago duplicado | Aprobada; cálculo, confirmación, pago y recuperación |
-| contratoOpenApiIncluyeNuevaFrontera | Contrato API desalineado con fachada nueva | Aprobada; exporta contrato de la aplicación |
+Autenticación y permisos; catálogo comercial filtrado por cliente; reserva idempotente; despacho y factura atómicos; rollback por fallo contable; recepción de compra idempotente; cálculo, confirmación y pago de nómina; 23 consultas de módulos y reportes; PDF/CSV; OpenAPI. Las nuevas pruebas PostgreSQL comprueban tipo JSONB, rechazo de una FK inexistente y dos ventas simultáneas que no pueden reservar las mismas unidades. Se conservan las pruebas unitarias de servicios y componentes transversales.
 
-La suite también comprende pruebas de servicios, validación, JWT, autorización, CRUD, contabilidad, compras, inventario, ventas, RRHH, reportes y outbox.
+## Ajustes de compatibilidad
 
-## Defectos detectados y corregidos
+V3 permite los tipos de DocumentoOrigen usados por los servicios y agrega la columna de justificación de requisiciones. Las consultas nativas de reportes tipan parámetros UUID nulos con CAST para que PostgreSQL pueda resolverlos. Las migraciones V1/V2 permanecen inmutables. Los datos de demostración son opcionales y no se cargan durante la transferencia de un archivo existente.
 
-1. Consultas de repositorio faltantes impedían compilar RRHH: se declararon superposición y vigencias.
-2. `ON CONFLICT (columnas)` de PostgreSQL impedía reservar stock en H2: sintaxis adaptada al perfil compatible.
-3. `pg_advisory_xact_lock` impedía calcular nómina local: reemplazado por `NominaLockPort` y lock de fila portable en `JpaNominaLock`.
-4. UUID binarios de consultas nativas de H2 rompían rentabilidad: conversión explícita mediante `JdbcValues`.
-5. Libro mayor intentaba ordenar una lista inmutable vacía: copia mutable antes de ordenar.
-6. Pago de nómina tenía transacción independiente: ahora comparte commit con estado y asiento.
-7. Despacho y factura podían quedar separados: fachada Nexus los hace atómicos y recuperables.
-8. JDK predeterminado más reciente era incompatible con instrumentación JaCoCo: ejecución de tests con el JDK 21 requerido; scripts seleccionan esa versión en macOS.
+## Repetición y límites
 
-## Plan de regresión y límites
+Iniciar PostgreSQL, crear una base dedicada `nexus_test` y ejecutar `./scripts/verificar.sh`. Configurar TEST_DB_URL, TEST_DB_USER y TEST_DB_PASSWORD si la base se encuentra en otro servidor. Cada ejecución crea un esquema aislado y lo conserva para inspección. No usar una base operativa para pruebas.
 
-Para repetir: `./scripts/verificar.sh` desde la carpeta del proyecto. Probar manualmente perfiles distintos, un pedido sin stock, una cuenta contable inactiva y un periodo cerrado. Para validar PostgreSQL, ejecutar una suite específica sobre ese motor: el resultado H2 no demuestra equivalencia completa de locks ni SQL.
-
-No se ejecutó una prueba de carga con 200 usuarios ni una medición sostenida de disponibilidad. Tampoco se certifica seguridad, exactitud fiscal o cumplimiento integral del alcance funcional. La cobertura de líneas supera el mínimo técnico del enunciado, pero no la meta excelente de 80% de la rúbrica. La cobertura funcional se describe por caso de uso, no se deduce de JaCoCo.
+No se certifican disponibilidad, capacidad para 200 usuarios, seguridad productiva ni validez fiscal. Las capacidades funcionales parciales siguen identificadas en los casos de uso.

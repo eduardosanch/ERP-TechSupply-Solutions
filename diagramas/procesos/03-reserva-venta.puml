@@ -20,24 +20,24 @@ actor Vendedor
 participant OperacionesPage as UI
 participant VentasController as API
 participant OrdenVentaService as Sale
-database H2
+database PostgreSQL
 Vendedor -> UI : productos, cantidades, cliente, almacén
 UI -> API : POST /ventas/ordenes + idempotencyKey
 API -> Sale : crear(request, ip)
 group transacción de reserva
- Sale -> H2 : buscar resultado previo de clave
+ Sale -> PostgreSQL : buscar resultado previo de clave
  alt reintento con misma solicitud
-  H2 --> Sale : orden existente
+  PostgreSQL --> Sale : orden existente
  else solicitud nueva
-  Sale -> H2 : productos + precios de servidor
-  Sale -> H2 : bloquear stock y cliente
+  Sale -> PostgreSQL : productos + precios de servidor
+  Sale -> PostgreSQL : bloquear stock y cliente
   Sale -> Sale : validar disponibilidad y crédito
-  Sale -> H2 : orden + detalles + reservas
-  Sale -> H2 : crédito comprometido + auditoría
+  Sale -> PostgreSQL : orden + detalles + reservas
+  Sale -> PostgreSQL : crédito comprometido + auditoría
  end
 end
 Sale --> UI : orden CONFIRMADA
-note right of H2
+note right of PostgreSQL
 El inventario físico no disminuye
 en la confirmación.
 end note

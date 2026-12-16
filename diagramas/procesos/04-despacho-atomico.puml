@@ -22,27 +22,27 @@ participant FlujoComercialController as API
 participant DespachoCompletoUseCase as Port
 participant FlujoComercialService as Flow
 participant DespachoFacturacionService as Sell
-database H2
+database PostgreSQL
 Almacen -> UI : despachar y facturar
 UI -> API : POST /nexus/despachos
 API -> Port : despachar(request, ip)
 Port -> Flow : implementación
 Flow -> Flow : permisos REMISION + FACTURA
-Flow -> H2 : bloquear orden + verificar sede
+Flow -> PostgreSQL : bloquear orden + verificar sede
 alt documentos existentes
- H2 --> Flow : remisión y factura
+ PostgreSQL --> Flow : remisión y factura
  Flow --> UI : resultado recuperado
 else orden pendiente
  group transacción única
   Flow -> Sell : crearRemision(request, ip)
-  Sell -> H2 : salida física + liberar reserva + envío
+  Sell -> PostgreSQL : salida física + liberar reserva + envío
   Flow -> Sell : emitirFactura(ordenId, ip)
-  Sell -> H2 : factura + crédito a saldo + asiento
-  Sell -> H2 : auditoría
+  Sell -> PostgreSQL : factura + crédito a saldo + asiento
+  Sell -> PostgreSQL : auditoría
  end
  Flow --> UI : remisión + factura
 end
-note over Flow,H2
+note over Flow,PostgreSQL
 Cualquier fallo provoca rollback de toda la operación.
 No se requiere una clave adicional: la orden identifica el efecto.
 end note

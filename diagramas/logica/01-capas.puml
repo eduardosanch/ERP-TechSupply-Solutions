@@ -51,8 +51,8 @@ package "Negocio / servicios de dominio" {
 package "Acceso a datos" {
  [Repositorios Spring Data] as Repo
 }
-package "Persistencia local" {
- database "H2 embebido\nbackend/data/nexus.mv.db" as DB
+package "Persistencia PostgreSQL" {
+ database "PostgreSQL\nbase nexus" as DB
 }
 Client --> Controller : HTTP + JWT
 Client --> Controllers

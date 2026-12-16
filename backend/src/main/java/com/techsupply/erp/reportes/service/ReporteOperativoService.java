@@ -35,7 +35,7 @@ public class ReporteOperativoService {
                 FROM factura f
                 JOIN orden_venta ov ON ov.id = f.orden_venta_id
                 JOIN almacen a ON a.id = ov.almacen_id
-                WHERE (:sedeId IS NULL OR a.sede_id = :sedeId)
+                WHERE (CAST(:sedeId AS uuid) IS NULL OR a.sede_id = :sedeId)
                 """, sedeId);
 
         BigDecimal totalCobrado = scalarDecimal("""
@@ -44,7 +44,7 @@ public class ReporteOperativoService {
                 JOIN factura f ON f.id = pc.factura_id
                 JOIN orden_venta ov ON ov.id = f.orden_venta_id
                 JOIN almacen a ON a.id = ov.almacen_id
-                WHERE (:sedeId IS NULL OR a.sede_id = :sedeId)
+                WHERE (CAST(:sedeId AS uuid) IS NULL OR a.sede_id = :sedeId)
                 """, sedeId);
 
         BigDecimal cxcPendiente = ventasTotales.subtract(totalCobrado).max(BigDecimal.ZERO);
@@ -55,7 +55,7 @@ public class ReporteOperativoService {
                 LEFT JOIN requisicion_compra rq ON rq.id = oc.requisicion_id
                 LEFT JOIN departamento d ON d.id = rq.departamento_id
                 WHERE oc.estado <> 'CANCELADA'
-                  AND (:sedeId IS NULL OR d.sede_id = :sedeId)
+                  AND (CAST(:sedeId AS uuid) IS NULL OR d.sede_id = :sedeId)
                 """, sedeId);
 
         long ocActivas = scalarLong("""
@@ -64,7 +64,7 @@ public class ReporteOperativoService {
                 LEFT JOIN requisicion_compra rq ON rq.id = oc.requisicion_id
                 LEFT JOIN departamento d ON d.id = rq.departamento_id
                 WHERE oc.estado IN ('EMITIDA', 'PARCIALMENTE_RECIBIDA')
-                  AND (:sedeId IS NULL OR d.sede_id = :sedeId)
+                  AND (CAST(:sedeId AS uuid) IS NULL OR d.sede_id = :sedeId)
                 """, sedeId);
 
         BigDecimal cxpPendiente = scalarDecimal("""
@@ -72,7 +72,7 @@ public class ReporteOperativoService {
                 FROM cuenta_por_pagar cxp
                 JOIN recepcion_bienes rb ON rb.id = cxp.recepcion_id
                 JOIN almacen a ON a.id = rb.almacen_id
-                WHERE (:sedeId IS NULL OR a.sede_id = :sedeId)
+                WHERE (CAST(:sedeId AS uuid) IS NULL OR a.sede_id = :sedeId)
                 """, sedeId);
 
         BigDecimal valorInventario = scalarDecimal("""
@@ -80,7 +80,7 @@ public class ReporteOperativoService {
                 FROM stock_almacen sa
                 JOIN producto p ON p.id = sa.producto_id
                 JOIN almacen a ON a.id = sa.almacen_id
-                WHERE (:sedeId IS NULL OR a.sede_id = :sedeId)
+                WHERE (CAST(:sedeId AS uuid) IS NULL OR a.sede_id = :sedeId)
                 """, sedeId);
 
         BigDecimal nominaPagada = sedeId == null
@@ -98,7 +98,7 @@ public class ReporteOperativoService {
                 FROM orden_venta ov
                 JOIN almacen a ON a.id = ov.almacen_id
                 WHERE ov.estado NOT IN ('CANCELADA', 'DESPACHADA')
-                  AND (:sedeId IS NULL OR a.sede_id = :sedeId)
+                  AND (CAST(:sedeId AS uuid) IS NULL OR a.sede_id = :sedeId)
                 """, sedeId);
 
         return new DashboardKpiResponse(
@@ -116,38 +116,38 @@ public class ReporteOperativoService {
         long reqs = scalarLong("""
                 SELECT COUNT(rq.id) FROM requisicion_compra rq
                 JOIN departamento d ON d.id = rq.departamento_id
-                WHERE (:sedeId IS NULL OR d.sede_id = :sedeId)
+                WHERE (CAST(:sedeId AS uuid) IS NULL OR d.sede_id = :sedeId)
                 """, sedeId);
 
         long ocs = scalarLong("""
                 SELECT COUNT(oc.id) FROM orden_compra oc
                 LEFT JOIN requisicion_compra rq ON rq.id = oc.requisicion_id
                 LEFT JOIN departamento d ON d.id = rq.departamento_id
-                WHERE (:sedeId IS NULL OR d.sede_id = :sedeId)
+                WHERE (CAST(:sedeId AS uuid) IS NULL OR d.sede_id = :sedeId)
                 """, sedeId);
 
         long recs = scalarLong("""
                 SELECT COUNT(rb.id) FROM recepcion_bienes rb
                 JOIN almacen a ON a.id = rb.almacen_id
-                WHERE (:sedeId IS NULL OR a.sede_id = :sedeId)
+                WHERE (CAST(:sedeId AS uuid) IS NULL OR a.sede_id = :sedeId)
                 """, sedeId);
 
         long ovs = scalarLong("""
                 SELECT COUNT(ov.id) FROM orden_venta ov
                 JOIN almacen a ON a.id = ov.almacen_id
-                WHERE (:sedeId IS NULL OR a.sede_id = :sedeId)
+                WHERE (CAST(:sedeId AS uuid) IS NULL OR a.sede_id = :sedeId)
                 """, sedeId);
 
         long facs = scalarLong("""
                 SELECT COUNT(f.id) FROM factura f
                 JOIN orden_venta ov ON ov.id = f.orden_venta_id
                 JOIN almacen a ON a.id = ov.almacen_id
-                WHERE (:sedeId IS NULL OR a.sede_id = :sedeId)
+                WHERE (CAST(:sedeId AS uuid) IS NULL OR a.sede_id = :sedeId)
                 """, sedeId);
 
         long emps = scalarLong("""
                 SELECT COUNT(e.id) FROM empleado e
-                WHERE e.activo = TRUE AND (:sedeId IS NULL OR e.sede_id = :sedeId)
+                WHERE e.activo = TRUE AND (CAST(:sedeId AS uuid) IS NULL OR e.sede_id = :sedeId)
                 """, sedeId);
 
         long noms = scalarLong("SELECT COUNT(id) FROM nomina WHERE estado = 'PAGADA'", null);
@@ -170,7 +170,7 @@ public class ReporteOperativoService {
                 JOIN almacen a ON a.id = ov.almacen_id
                 JOIN detalle_orden_venta dov ON dov.orden_venta_id = ov.id
                 JOIN producto p ON p.id = dov.producto_id
-                WHERE (:sedeId IS NULL OR a.sede_id = :sedeId)
+                WHERE (CAST(:sedeId AS uuid) IS NULL OR a.sede_id = :sedeId)
                 GROUP BY p.id, p.sku, p.nombre
                 ORDER BY ingresos DESC
                 """, sedeId);
@@ -186,7 +186,7 @@ public class ReporteOperativoService {
                 JOIN detalle_orden_venta dov ON dov.orden_venta_id = ov.id
                 JOIN producto p ON p.id = dov.producto_id
                 JOIN categoria_producto cp ON cp.id = p.categoria_id
-                WHERE (:sedeId IS NULL OR a.sede_id = :sedeId)
+                WHERE (CAST(:sedeId AS uuid) IS NULL OR a.sede_id = :sedeId)
                 GROUP BY cp.id, cp.nombre
                 ORDER BY ingresos DESC
                 """, sedeId);
@@ -202,7 +202,7 @@ public class ReporteOperativoService {
                 JOIN cliente c ON c.id = f.cliente_id
                 JOIN detalle_orden_venta dov ON dov.orden_venta_id = ov.id
                 JOIN producto p ON p.id = dov.producto_id
-                WHERE (:sedeId IS NULL OR a.sede_id = :sedeId)
+                WHERE (CAST(:sedeId AS uuid) IS NULL OR a.sede_id = :sedeId)
                 GROUP BY c.id, c.rfc, c.razon_social
                 ORDER BY ingresos DESC
                 """, sedeId);

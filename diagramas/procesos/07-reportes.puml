@@ -21,17 +21,17 @@ participant ReportesPage as UI
 participant ReporteController as API
 participant ReporteOperativoService as Read
 participant PdfExportService as PDF
-database H2
+database PostgreSQL
 Direccion -> UI : seleccionar reporte
 UI -> API : GET /reportes/dashboard
 API -> Read : dashboardKpis()
 Read -> Read : permiso + alcance por sede
-Read -> H2 : agregaciones
+Read -> PostgreSQL : agregaciones
 Read --> UI : indicadores
 Direccion -> UI : exportar
 UI -> API : GET /reportes/pdf/balance-general
 API -> PDF : exportar PDF
-PDF -> H2 : lectura contable
+PDF -> PostgreSQL : lectura contable
 PDF -> PDF : render OpenPDF
 PDF --> UI : application/pdf
 note right of PDF

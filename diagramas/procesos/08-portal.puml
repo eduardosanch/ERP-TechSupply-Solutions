@@ -21,17 +21,17 @@ participant OperacionesPage as UI
 participant FlujoComercialController as API
 participant ContextoComercialService as Read
 participant OrdenVentaService as Write
-database H2
+database PostgreSQL
 Cliente -> UI : abrir flujo comercial
 UI -> API : GET /nexus/contexto-comercial
 API -> Read : consultar()
-Read -> H2 : catálogo activo + almacenes
+Read -> PostgreSQL : catálogo activo + almacenes
 Read -> Read : filtrar clientes por principal.clienteId
 Read --> UI : solo cliente propio
 Cliente -> UI : confirmar pedido
 UI -> Write : POST /ventas/ordenes
 Write -> Write : requireClienteAccess(clienteId)
-Write -> H2 : reservar existencias y crédito
+Write -> PostgreSQL : reservar existencias y crédito
 Cliente -> Write : intentar despachar
 Write --> Cliente : 403 (sin permiso)
 

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-16",
+  "source": "H2, copia de solo lectura",
+  "target": "PostgreSQL 19.0",
+  "rows": 550,
+  "source_preserved": true,
+  "atomic_data_copy": true,
+  "validation": "conteos por tabla, claves for\u00e1neas y checks de PostgreSQL"
+}

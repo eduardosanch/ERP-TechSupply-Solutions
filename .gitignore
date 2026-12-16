@@ -1,0 +1,13 @@
+# Secretos y datos de ejecución
+.env
+.env.*
+!.env.example
+backend/data/
+postgres-data/
+# Dependencias y compilados
+**/node_modules/
+**/target/
+frontend/dist/
+*.tsbuildinfo
+*.log
+.DS_Store

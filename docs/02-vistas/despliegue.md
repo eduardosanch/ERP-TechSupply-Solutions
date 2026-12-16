@@ -1,13 +1,11 @@
 # Vista de despliegue
 
-La topología entregada es **local**, de una sola instancia:
-
-1. Navegador → Vite en `127.0.0.1:5174` para la SPA React.
+1. Navegador → Vite en `127.0.0.1:5174` para React.
 2. Vite → Spring Boot en `127.0.0.1:8082` mediante proxy `/api`, `/v3` y `/swagger-ui`.
-3. Spring Data → H2 embebido → `backend/data/nexus.mv.db`.
+3. Spring Data JPA → JDBC/TCP → PostgreSQL en `127.0.0.1:5433`, base `nexus`.
 
-H2 no necesita proceso independiente ni cuenta cloud. No abrir dos JVM sobre el mismo archivo. Para respaldar, detener el backend y copiar toda la carpeta de datos. Para una demo nueva, detenerlo y mover esa carpeta a otra ubicación; el siguiente arranque la recrea.
+PostgreSQL corre como proceso separado, mediante `scripts/postgres.sh` o el servicio de `compose.yaml`. La instalación nativa mantiene datos en `backend/data/postgres/`; Docker en su volumen persistente. No utilizar ambas alternativas sobre el mismo puerto. Flyway administra las migraciones y Hibernate valida el esquema.
 
-El diagrama [local](../../diagramas/despliegue/01-local.puml) describe lo implementado. El [objetivo](../../diagramas/despliegue/02-objetivo.puml) documenta evolución hacia proxy HTTPS, build estático y PostgreSQL. Este segundo escenario requiere secretos reales, política TLS, revisión de migraciones y pruebas específicas; no se declara desplegado.
+El [diagrama local](../../diagramas/despliegue/01-local.puml) describe esta topología. El [objetivo](../../diagramas/despliegue/02-objetivo.puml) añade proxy HTTPS y una base administrada para despliegue remoto; esa infraestructura remota no se considera desplegada.
 
-La aplicación se liga a loopback para la demostración. Su configuración local de secreto y usuarios no se reutiliza en un despliegue público. Las metas de disponibilidad y concurrencia dependen de infraestructura y mediciones adicionales.
+La [guía PostgreSQL](../postgresql.md) explica credenciales, copia de datos H2 y respaldos. Los servicios locales se ligan a loopback. Las metas de disponibilidad y concurrencia requieren mediciones e infraestructura específicas.

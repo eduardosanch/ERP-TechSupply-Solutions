@@ -15,9 +15,10 @@ import static org.junit.jupiter.api.Assertions.*;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
-@SpringBootTest(properties={"spring.datasource.url=jdbc:h2:mem:nexus-integration;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1","spring.jpa.hibernate.ddl-auto=create-drop"})
+@SpringBootTest
+@org.springframework.test.context.ActiveProfiles("postgres")
 @AutoConfigureMockMvc
-class NexusFlowIntegrationTest {
+class NexusFlowIntegrationTest extends com.techsupply.erp.PostgresTestSupport {
  @Autowired MockMvc mvc; @Autowired ObjectMapper json; @Autowired ProductoRepository productos; @Autowired ClienteRepository clientes; @Autowired AlmacenRepository almacenes; @Autowired StockAlmacenRepository stock; @Autowired OrdenVentaRepository ordenes; @Autowired FacturaRepository facturas; @Autowired RemisionRepository remisiones; @Autowired CuentaContableRepository cuentas;
  String token; UUID producto,cliente,almacen;
  @BeforeEach void init() throws Exception {
@@ -102,5 +103,27 @@ class NexusFlowIntegrationTest {
   String contract=mvc.perform(get("/v3/api-docs")).andExpect(status().isOk()).andReturn().getResponse().getContentAsString();
   JsonNode spec=json.readTree(contract);assertTrue(spec.get("paths").has("/api/v1/nexus/despachos"));
   java.nio.file.Files.writeString(java.nio.file.Path.of("target/openapi.json"),json.writerWithDefaultPrettyPrinter().writeValueAsString(spec));
+ }
+
+ @Autowired org.springframework.jdbc.core.JdbcTemplate jdbc;
+ @Test void postgresImponeIntegridadYConservaJsonb() {
+  assertEquals("PostgreSQL",jdbc.execute((org.springframework.jdbc.core.ConnectionCallback<String>) c->c.getMetaData().getDatabaseProductName()));
+  assertEquals("jsonb",jdbc.queryForObject("SELECT data_type FROM information_schema.columns WHERE table_schema=current_schema() AND table_name='bitacora_auditoria' AND column_name='valor_nuevo'",String.class));
+  assertThrows(org.springframework.dao.DataIntegrityViolationException.class,()->jdbc.update("INSERT INTO stock_almacen(id,producto_id,almacen_id,cantidad_fisica,cantidad_reservada,ultima_actualizacion) VALUES(?,?,?,1,0,now())",UUID.randomUUID(),UUID.randomUUID(),almacen));
+ }
+ @Test void ventasConcurrentesNoSobrevendenEnPostgres() throws Exception {
+  var before=stock.findByProductoIdAndAlmacenId(producto,almacen).orElseThrow();
+  int available=before.getCantidadFisica()-before.getCantidadReservada();
+  assertTrue(available>0);
+  var pool=java.util.concurrent.Executors.newFixedThreadPool(2);
+  try {
+   java.util.concurrent.Callable<org.springframework.test.web.servlet.MvcResult> operation=()->mvc.perform(post("/api/v1/ventas/ordenes").header("Authorization","Bearer "+token).contentType("application/json").content(json.writeValueAsString(Map.of("clienteId",cliente,"almacenId",almacen,"canal","OFICINA_COMERCIAL","condicionPago","CREDITO","descuentoTotal",0,"idempotencyKey",UUID.randomUUID().toString(),"detalles",List.of(Map.of("productoId",producto,"cantidad",available)))))).andReturn();
+   var results=pool.invokeAll(List.of(operation,operation));
+   var responses=List.of(results.get(0).get(),results.get(1).get());
+   assertEquals(List.of(201,422),responses.stream().map(r->r.getResponse().getStatus()).sorted().toList());
+   assertEquals(before.getCantidadFisica(),stock.findByProductoIdAndAlmacenId(producto,almacen).orElseThrow().getCantidadReservada());
+   String winner=json.readTree(responses.stream().filter(r->r.getResponse().getStatus()==201).findFirst().orElseThrow().getResponse().getContentAsString()).get("id").asText();
+   postJson("/ventas/ordenes/"+winner+"/cancelar",Map.of(),200);
+  } finally { pool.shutdownNow(); }
  }
 }

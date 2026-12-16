@@ -4,9 +4,9 @@
 
 JDK 21, Maven 3.9+, Node 20.19+ y npm. En macOS `scripts/backend.sh` selecciona Java 21; en otro sistema configura `JAVA_HOME` y `PATH` apuntando al JDK 21 antes de ejecutar Maven. La versión predeterminada de Java de otras herramientas puede ser distinta.
 
-Desde `variante-nexus/`, ejecutar `./scripts/backend.sh`. En otra terminal, `cd frontend`, `npm ci`, `npm run dev`. React abre el puerto 5174 y la API usa 8082. No hay secretos ni credenciales de servicios externos necesarios para el perfil local. Si un puerto está ocupado, detener la otra instancia; si cambia el puerto API, ajustar el proxy de Vite.
+Desde la raíz, copiar `.env.example` a `.env`, ejecutar `./scripts/postgres.sh start` (o `docker compose up -d postgres`) y después `./scripts/backend.sh`. En otra terminal, `cd frontend`, `npm ci`, `npm run dev`. React abre el puerto 5174 y la API usa 8082. La conexión usa DB_URL, DB_USER y DB_PASSWORD; los valores de demostración están en `.env.example`. Si un puerto está ocupado, detener la otra instancia; si cambia el puerto API, ajustar el proxy de Vite.
 
-El fixture `LocalDemoData` crea un conjunto consistente la primera vez que no encuentra usuarios. H2 se guarda en `backend/data/nexus.mv.db`. Después de cargar, el contenido permanece entre reinicios. Si inicia el siguiente año, crear periodos y presupuestos del año correspondiente desde Finanzas; el seed no sobreescribe una instalación existente.
+El fixture `LocalDemoData` crea un conjunto consistente la primera vez que no encuentra usuarios. PostgreSQL conserva los datos de la instancia nativa en `backend/data/postgres/`, o en el volumen Docker. Después de cargar, el contenido permanece entre reinicios. Si inicia el siguiente año, crear periodos y presupuestos del año correspondiente desde Finanzas; el seed no sobreescribe una instalación existente.
 
 ## Compilación y distribución
 
@@ -30,15 +30,15 @@ Para servir el build React localmente, usar un servidor estático con proxy `/ap
 
 | Archivo / variable | Uso |
 |---|---|
-| `application.yml` | Perfil local por defecto, API en loopback:8082, JWT de demo |
-| `application-local.yml` | H2 archivo, modo PostgreSQL, generación local del esquema |
-| `application-postgres.yml` | Perfil opcional, credenciales externas y migraciones |
+| `application.yml` | Perfil postgres por defecto, API en loopback:8082, JWT de demo |
+| `application-local.yml` | Configuración PostgreSQL para desarrollo local |
+| `application-postgres.yml` | Conexión PostgreSQL, Flyway activo y validación Hibernate |
 | `PORT` | Puerto API; actualizar proxy Vite si se cambia |
 | `JWT_SECRET` | Secreto de firma; el valor incluido es exclusivo de demo |
 | `VITE_API_URL` | Base de la API en compilación React; predeterminado `/api/v1` |
-| `DB_URL`, `DB_USER`, `DB_PASSWORD` | Solo perfil PostgreSQL opcional |
+| `DB_URL`, `DB_USER`, `DB_PASSWORD` | Conexión PostgreSQL de aplicación |
 
-El esquema SQL PostgreSQL se mantiene en `backend/src/main/resources/db/migration/V1__schema.sql`. No se ejecuta en la demo H2. La estructura local proviene de entidades JPA; no se afirma igualdad de todas las restricciones SQL entre motores.
+El esquema SQL PostgreSQL se mantiene en `backend/src/main/resources/db/migration/V1__schema.sql`. Flyway ejecuta V1..V3 y Hibernate valida las entidades contra las tablas. No usar ddl-auto:update para evolucionar el esquema.
 
 ## API
 
@@ -48,7 +48,7 @@ La proyección `/api/v1/nexus/contexto-comercial` no entrega otros clientes a un
 
 ## Respaldo, reinicio y extensión
 
-Detener el backend antes de copiar `backend/data/`. Para empezar otra demostración, **mover** esa carpeta a una copia de respaldo y volver a iniciar. No se ofrece una ruta HTTP de borrado global.
+Usar `pg_dump` para respaldos consistentes de PostgreSQL y restaurar en una base nueva. Los archivos H2 existentes se conservan como respaldo de la transferencia; no contienen las operaciones posteriores en PostgreSQL. No se ofrece una ruta HTTP de borrado global.
 
 Para extender un módulo, definir DTO con Bean Validation, una operación de servicio con reglas y alcance, repositorios y pruebas. Si atraviesa varios módulos y requiere atomicidad, introducir un puerto de aplicación y un coordinador transaccional como el ejemplo Nexus. Actualizar diagrama de clases, caso de uso, API y trazabilidad en el mismo cambio.
 
@@ -57,3 +57,7 @@ No se deben introducir llamadas externas dentro de una transacción de stock/con
 ## Verificación
 
 `./scripts/verificar.sh` ejecuta Maven y compila React. Los resultados están en `backend/target/surefire-reports` y `backend/target/site/jacoco`. La versión Java 21 evita incompatibilidades de JaCoCo/Mockito observadas con el JDK predeterminado más reciente del equipo. El reporte de ejecución de la entrega documenta lo que efectivamente pasó.
+
+## PostgreSQL y datos existentes
+
+Consultar la [guía de PostgreSQL](postgresql.md) para instalar, migrar H2, configurar una base de pruebas y respaldar. Las pruebas de integración requieren PostgreSQL real.

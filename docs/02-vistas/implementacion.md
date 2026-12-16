@@ -26,4 +26,4 @@ variante-nexus/
 
 La carpeta es autónoma: sus imports y builds no dependen de `../frontend` ni `../backend`. Los paquetes `com.techsupply.erp` agrupan las responsabilidades de dominio. La capa `nexus` introduce un límite nuevo verificable. No hay runtime Python en la entrega.
 
-Los recursos React se construyen con Vite; el backend se empaqueta con Maven. El perfil local materializa el esquema y `LocalDemoData` inicializa datos solo si no existen usuarios. Los archivos generados de datos, dependencias y compilación están excluidos de Git.
+Los recursos React se construyen con Vite; el backend se empaqueta con Maven. Flyway materializa y evoluciona el esquema PostgreSQL y `LocalDemoData` inicializa datos solo si no existen usuarios. Los archivos generados de datos, dependencias y compilación están excluidos de Git.

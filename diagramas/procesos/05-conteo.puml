@@ -20,18 +20,18 @@ actor Almacen
 participant InventarioController as API
 participant ConteoAbcService as Conteo
 participant StockService as Inv
-database H2
+database PostgreSQL
 Almacen -> API : crear conteo con cantidades físicas
 API -> Conteo : crearConteo(request)
-Conteo -> H2 : snapshot teórico + diferencias
+Conteo -> PostgreSQL : snapshot teórico + diferencias
 Almacen -> API : ajustar conteo
 API -> Conteo : ajustarConteo(id)
 group transacción
- Conteo -> H2 : validar estado y diferencias
+ Conteo -> PostgreSQL : validar estado y diferencias
  Conteo -> Inv : registrarMovimiento(AJUSTE)
- Inv -> H2 : validar físico >= reservado
- Inv -> H2 : movimiento + stock + auditoría
- Conteo -> H2 : conteo AJUSTADO
+ Inv -> PostgreSQL : validar físico >= reservado
+ Inv -> PostgreSQL : movimiento + stock + auditoría
+ Conteo -> PostgreSQL : conteo AJUSTADO
 end
 
 @enduml

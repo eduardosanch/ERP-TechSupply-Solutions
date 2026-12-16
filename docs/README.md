@@ -15,3 +15,5 @@ Orden sugerido de lectura:
 Todos los [diagramas](../diagramas/README.md) están disponibles como fuentes `.puml` editables y SVG. El contrato completo se obtiene desde la aplicación Java: `/v3/api-docs`; Swagger permite probarlo.
 
 `inventario-proyecto.json` contiene rutas, líneas y hashes de los archivos textuales del proyecto. Excluye dependencias, compilados, credenciales y temporales. `indice-diagramas.json` inventaría los artefactos UML.
+
+[Guía PostgreSQL y transferencia de datos](postgresql.md).

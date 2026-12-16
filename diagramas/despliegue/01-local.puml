@@ -15,31 +15,33 @@ skinparam actorBorderColor #47653A
 skinparam usecaseBackgroundColor #EFF4E3
 skinparam sequenceParticipantBackgroundColor #E7EED9
 skinparam sequenceLifeLineBorderColor #A0B48A
-title TechSupply Nexus · despliegue de demostración
-node "Equipo del evaluador" {
+title TechSupply Nexus · despliegue local PostgreSQL
+node "Equipo de desarrollo" {
  node "Navegador" {
- artifact "React SPA" as Browser
-}
- node "Node.js / Vite :5174" {
- artifact "Frontend React" as SPA
-}
- node "JVM Java 21 / Spring Boot :8082" {
-  artifact "API REST + aplicación Nexus" as API
-  component "Servicios ERP" as Services
-  component "Driver H2" as Driver
+  artifact "React SPA" as Browser
  }
- folder "Disco local" {
- database "backend/data/nexus.mv.db" as DB
+ node "Vite :5174" {
+  artifact "Frontend" as SPA
+ }
+ node "JVM Java 21 / Spring Boot :8082" {
+  artifact "API REST y servicios" as API
+  component "JPA / driver PostgreSQL" as Driver
+  component "Flyway" as Flyway
+ }
+ node "PostgreSQL :5433 (nativo o Docker)" {
+  database "nexus" as DB
+ }
+ folder "Datos persistentes / volumen" as Disk
+ Browser --> SPA : HTTP
+ SPA --> API : proxy /api
+ API --> Driver
+ Driver --> DB : JDBC / TCP
+ Flyway --> DB : V1, V2, V3
+ DB --> Disk
 }
- Browser --> SPA : HTTP: recursos y /api/v1/*
- SPA --> API : proxy HTTP loopback
- API --> Services
- Services --> Driver : JPA
- Driver --> DB : archivo local
-}
-note bottom of DB
-No requiere Supabase, PostgreSQL ni Docker.
-Una instancia de la aplicación por archivo.
+note bottom of Disk
+Nativo: backend/data/postgres
+Docker: volumen postgres_data
+Respaldos lógicos con pg_dump
 end note
-
 @enduml

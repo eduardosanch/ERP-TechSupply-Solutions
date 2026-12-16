@@ -2,7 +2,7 @@
 
 ## Propósito y límites
 
-ERP académico de una distribuidora TI con tres sedes y ocho módulos. El sistema prioriza diseño 4+1 coherente con Java orientado a objetos, ejecución local y procesos integrados en React. El requisito de datos locales sustituye la necesidad de desplegar un motor de base de datos externo para la demo. No sustituye una validación de infraestructura productiva.
+ERP académico de una distribuidora TI con tres sedes y ocho módulos. El sistema prioriza diseño 4+1 coherente con Java orientado a objetos, ejecución local y procesos integrados en React. PostgreSQL puede ejecutarse localmente en una instancia nativa o Docker. No sustituye una validación de infraestructura productiva.
 
 ## Requisitos funcionales del sistema
 

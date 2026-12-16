@@ -2,7 +2,7 @@
 
 ## Decisión central
 
-Monolito modular orientado a objetos con **casos de uso coordinados en una capa de aplicación**. React presenta datos y captura intención. Spring MVC valida contratos HTTP. Los servicios de aplicación definen las fronteras de transacción que atraviesan módulos. Los servicios de negocio conservan reglas específicas. Spring Data JPA abstrae el acceso al almacenamiento local.
+Monolito modular orientado a objetos con **casos de uso coordinados en una capa de aplicación**. React presenta datos y captura intención. Spring MVC valida contratos HTTP. Los servicios de aplicación definen las fronteras de transacción que atraviesan módulos. Los servicios de negocio conservan reglas específicas. Spring Data JPA abstrae el acceso a PostgreSQL.
 
 El diseño evita distribuir un único caso de uso transaccional entre varias solicitudes cuando la operación debe quedar completa: `FlujoComercialService` ejecuta remisión y factura de forma conjunta. Esto reduce estados intermedios y deja una frontera fácil de explicar y probar.
 
@@ -26,7 +26,7 @@ El módulo Ventas utiliza `OrdenVentaService` y `DespachoFacturacionService`; In
 
 Se utilizan UUID para identidad y `BigDecimal` para importes. La confirmación y el despacho son transacciones distintas. La primera reserva; la segunda registra salida y facturación. En reintentos, la fachada vuelve a comprobar permisos y sede antes de devolver documentos existentes. Si solo existe una remisión o factura previa, exige revisión en lugar de inventar una reparación.
 
-El perfil local usa H2 embebido en archivo y Hibernate para materializar tablas. Las entidades que representan IDs externos mediante UUID no crean automáticamente todas las FK descritas en el SQL PostgreSQL; sus servicios realizan validaciones. No se afirma equivalencia total de restricciones ni semántica de concurrencia entre ambos motores.
+El perfil predeterminado `postgres` utiliza PostgreSQL. Flyway aplica el esquema normalizado, sus claves foráneas, restricciones e índices; Hibernate valida las tablas sin modificarlas automáticamente. V3 alinea los tipos de documento y la justificación de requisiciones con los servicios.
 
 ## Componentes transversales
 
@@ -34,8 +34,8 @@ Autenticación/autorización, búsqueda y paginación, reportería, auditoría, 
 
 ## Despliegue y evolución
 
-Vite sirve React en 5174 y envía `/api` al backend en 8082, ambos ligados a loopback. H2 persiste en `backend/data/`. El perfil `postgres` conserva una evolución posible con migraciones y credenciales, pero no se considera desplegado ni probado en un servicio remoto. La demo está pensada para una sola JVM por archivo local.
+Vite sirve React en 5174 y envía `/api` al backend en 8082. El backend se conecta mediante JDBC a PostgreSQL, que corre en otro proceso. El arranque local admite una instancia nativa o Docker; un servidor remoto se configura con DB_URL, DB_USER y DB_PASSWORD.
 
 ## Evaluación
 
-Las pruebas de servicio verifican las reglas de cada módulo. Las pruebas de integración ejercitan la API completa mediante MockMvc con H2 real: autenticación, contexto filtrado, reserva idempotente, despacho, recuperación sin duplicar y rollback ante fallo contable. Los resultados exactos se registran en el reporte de pruebas. Las metas de carga, disponibilidad y cobertura del enunciado no se declaran cumplidas sin medición.
+Las pruebas de servicio verifican las reglas de cada módulo. Las pruebas de integración ejercitan la API completa mediante MockMvc con PostgreSQL real: autenticación, contexto filtrado, reserva idempotente, despacho, recuperación sin duplicar y rollback ante fallo contable. Los resultados exactos se registran en el reporte de pruebas. Las metas de carga, disponibilidad y cobertura del enunciado no se declaran cumplidas sin medición.

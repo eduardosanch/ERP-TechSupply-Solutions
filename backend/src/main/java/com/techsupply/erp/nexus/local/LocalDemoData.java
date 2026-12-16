@@ -9,7 +9,7 @@ import com.techsupply.erp.shared.document.DocumentoOrigen;
 import jakarta.persistence.EntityManager;
 import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
-import org.springframework.context.annotation.Profile;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -17,9 +17,9 @@ import java.math.BigDecimal;
 import java.time.*;
 import java.util.*;
 
-/** Fixture reproducible, aislado del perfil PostgreSQL. No se ejecuta en producción. */
+/** Datos de demostración opcionales. Desactivar app.demo.enabled en producción. */
 @Component
-@Profile("local")
+@ConditionalOnProperty(name="app.demo.enabled", havingValue="true", matchIfMissing=false)
 public class LocalDemoData implements ApplicationRunner {
     private final EntityManager em;
     private final PasswordEncoder encoder;

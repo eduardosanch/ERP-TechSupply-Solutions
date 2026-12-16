@@ -20,11 +20,11 @@ title TechSupply Nexus · componentes físicos
 [API REST] --> [Aplicación Nexus]
 [Aplicación Nexus] --> [Servicios ERP]
 [Servicios ERP] --> [Spring Data JPA]
-database "H2 local" as H2
-[Spring Data JPA] --> H2
+database "PostgreSQL" as PostgreSQL
+[Spring Data JPA] --> PostgreSQL
 [API REST] --> [OpenAPI / Swagger]
 [Servicios ERP] --> [OpenPDF]
 [Servicios ERP] --> [Auditoría]
-[LocalDemoData] --> H2 : primer arranque
+[LocalDemoData] --> PostgreSQL : primer arranque
 
 @enduml

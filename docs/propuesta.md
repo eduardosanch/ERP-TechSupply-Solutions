@@ -10,7 +10,7 @@ TechSupply Nexus es un ERP para una distribuidora de componentes electrónicos y
 | Inicio | Indicadores de inventario, ventas, pedidos y obligaciones obtenidos de la API |
 | Flujo comercial | Reserva inicial; despacho y factura atómicos mediante `DespachoCompletoUseCase` |
 | Portal B2B | Contexto comercial filtrado por identidad del cliente |
-| Arranque | Perfil local, H2 en archivo y datos de demostración reproducibles |
+| Arranque | PostgreSQL con Flyway y datos de demostración reproducibles |
 | Personas e inteligencia | Rutas protegidas para RRHH y reportes |
 | Consistencia de nómina | Pago, estado y asiento contable participan en la misma transacción |
 | Seguridad | JWT, BCrypt, autorización por método y validación de alcance |
@@ -21,4 +21,4 @@ La operación **Despachar y facturar** bloquea la orden y coordina remisión, sa
 
 El dominio utiliza UUID para identidad, `BigDecimal` para importes, contratos DTO, reservas de existencias, cuentas contables e historiales laborales. Los servicios de aplicación coordinan módulos y los servicios específicos aplican las reglas de cada área.
 
-La persistencia embebida permite ejecutar el sistema sin instalar un motor externo. El perfil PostgreSQL documenta una opción de despliegue. La demostración local no acredita por sí sola metas de alta disponibilidad o carga productiva. Las capacidades parciales y previstas se identifican en los casos de uso.
+La persistencia usa PostgreSQL con restricciones relacionales y migraciones versionadas. El motor puede ejecutarse localmente o en un servidor configurado. La demostración local no acredita por sí sola metas de alta disponibilidad o carga productiva. Las capacidades parciales y previstas se identifican en los casos de uso.

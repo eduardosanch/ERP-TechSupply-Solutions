@@ -24,24 +24,24 @@ participant OrdenCompraService as OC
 participant RecepcionService as Rec
 participant StockService as Inv
 participant ContabilidadIntegracionService as Acc
-database H2
+database PostgreSQL
 Compras -> API : crear requisición
 API -> Req : crear(...)
 Compras -> API : aprobar requisición
 API -> Req : aprobar(id)
-Req -> H2 : comprometer presupuesto
+Req -> PostgreSQL : comprometer presupuesto
 Compras -> API : crear orden
 API -> OC : crear(request)
 Almacen -> API : recibir(idempotencyKey, partidas)
 API -> Rec : registrar(request)
 group una transacción
- Rec -> H2 : validar pendiente + clave
+ Rec -> PostgreSQL : validar pendiente + clave
  Rec -> Inv : registrar entrada
- Inv -> H2 : stock y movimiento
- Rec -> H2 : recepción + cuenta por pagar
+ Inv -> PostgreSQL : stock y movimiento
+ Rec -> PostgreSQL : recepción + cuenta por pagar
  Rec -> Acc : contabilizarRecepcionCompra
- Acc -> H2 : origen + asiento + detalle
- Rec -> H2 : presupuesto ejercido + auditoría
+ Acc -> PostgreSQL : origen + asiento + detalle
+ Rec -> PostgreSQL : presupuesto ejercido + auditoría
 end
 Rec --> Almacen : recepción persistida
 

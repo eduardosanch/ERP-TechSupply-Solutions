@@ -1,12 +1,14 @@
 spring:
+  config:
+    import: optional:file:../.env[.properties],optional:file:.env[.properties]
   application:
     name: techsupply-nexus
   profiles:
-    default: local
+    default: postgres
   jpa:
     open-in-view: false
   flyway:
-    enabled: false
+    enabled: true
 server:
   port: ${PORT:8082}
   address: 127.0.0.1

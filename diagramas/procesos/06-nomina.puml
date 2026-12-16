@@ -20,25 +20,25 @@ actor RRHH
 participant RrhhController as API
 participant NominaService as HR
 participant AsientoContableService as Acc
-database H2
+database PostgreSQL
 RRHH -> API : generar borrador(periodo)
 API -> HR : generarBorrador
-HR -> H2 : historiales vigentes + asistencias
-HR -> H2 : nómina BORRADOR + detalles
+HR -> PostgreSQL : historiales vigentes + asistencias
+HR -> PostgreSQL : nómina BORRADOR + detalles
 RRHH -> API : confirmar(id)
 API -> HR : confirmar(id)
 group transacción de confirmación
- HR -> H2 : lock nómina + validar estado
+ HR -> PostgreSQL : lock nómina + validar estado
  HR -> Acc : asiento de obligación
- HR -> H2 : estado CONFIRMADA
+ HR -> PostgreSQL : estado CONFIRMADA
 end
 RRHH -> API : pagar(id, clave)
 API -> HR : pagar(id, request)
 group transacción única de pago Nexus
- HR -> H2 : lock nómina + verificar idempotencia
- HR -> H2 : guardar pago (misma transacción)
+ HR -> PostgreSQL : lock nómina + verificar idempotencia
+ HR -> PostgreSQL : guardar pago (misma transacción)
  HR -> Acc : póliza de pago
- HR -> H2 : estado PAGADA + auditoría
+ HR -> PostgreSQL : estado PAGADA + auditoría
 end
 
 @enduml

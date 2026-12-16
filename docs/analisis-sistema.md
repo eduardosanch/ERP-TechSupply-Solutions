@@ -9,7 +9,7 @@ TechSupply Nexus integra seguridad, catálogos, compras, inventario, ventas, con
 - **Trazabilidad:** los documentos operativos se vinculan a sus registros contables y eventos de auditoría.
 - **Control de acceso:** el backend comprueba permisos, sede y propiedad de los datos del cliente.
 - **Gestión de personas:** historiales por vigencia, asistencia, vacaciones y nómina integrada.
-- **Ejecución accesible:** almacenamiento H2 embebido y datos de demostración sin configuración de servicios externos.
+- **Ejecución accesible:** PostgreSQL local y datos de demostración configurables.
 
 ## Organización técnica
 

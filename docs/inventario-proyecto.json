@@ -1,8 +1,8 @@
 [
   {
     "ruta": "README.md",
-    "lineas": 56,
-    "sha256": "b4edf68c72d50a23b23f8290bc33ed7033256afe2298b5daf8330f9240a99f93"
+    "lineas": 233,
+    "sha256": "c661f19abb84fd89266f1a26e14a7272598bb210834277845d48bc92e06d62d3"
   },
   {
     "ruta": "api/README.md",
@@ -17,7 +17,7 @@
   {
     "ruta": "backend/pom.xml",
     "lineas": 135,
-    "sha256": "63b8fb2a2290a9e0b1e91143f33024c3c024f291aa7d7172c5eb952c71b2bab7"
+    "sha256": "9eb80623492134b1c5bb8e16b2fde1c23a822093dcc6f878bc4c32b84de00ef2"
   },
   {
     "ruta": "backend/src/main/java/com/techsupply/erp/ErpApplication.java",
@@ -707,7 +707,7 @@
   {
     "ruta": "backend/src/main/java/com/techsupply/erp/nexus/local/LocalDemoData.java",
     "lineas": 66,
-    "sha256": "68155e0c9577345002dc0140b6c6fc3e81b3023d187eb35fe7983fc418ecda13"
+    "sha256": "46e7f46fd8d30207fe8f69d2db2bf082c834e7b9be90e2942fc75d759787493f"
   },
   {
     "ruta": "backend/src/main/java/com/techsupply/erp/nexus/local/LocalPermissions.java",
@@ -792,7 +792,7 @@
   {
     "ruta": "backend/src/main/java/com/techsupply/erp/reportes/service/ReporteOperativoService.java",
     "lineas": 277,
-    "sha256": "8b96a184386e0481ca38318b2c5ae51585b287928d8bf351e5fec5789178fad3"
+    "sha256": "1b45fe8a198f7b3ab552da54450c1cbce27728ccac2262a0573ee841e98c48d5"
   },
   {
     "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/RrhhController.java",
@@ -1426,18 +1426,18 @@
   },
   {
     "ruta": "backend/src/main/resources/application-local.yml",
-    "lineas": 14,
-    "sha256": "d6bc8db635397ba3db70bc1cfd32b43eb4fa2e57a4c844c02bac2e4dabe6d487"
+    "lineas": 15,
+    "sha256": "1c34dfc180301d3b470f2e1ba34dbd13cef8334a9d08cfb0db02bc199065dfb3"
   },
   {
     "ruta": "backend/src/main/resources/application-postgres.yml",
-    "lineas": 13,
-    "sha256": "6370917079b633cbcb442b34ae42ca23723d8f809a3a0f10b2ad212045ed9cbf"
+    "lineas": 15,
+    "sha256": "1c34dfc180301d3b470f2e1ba34dbd13cef8334a9d08cfb0db02bc199065dfb3"
   },
   {
     "ruta": "backend/src/main/resources/application.yml",
-    "lineas": 24,
-    "sha256": "05907a9cee97a8f78a9f45186bd0cfaa2bba77c7f4ce20e09166493c0c779f23"
+    "lineas": 26,
+    "sha256": "f0369f2aab348b6488e98d7f25284c4b737aeff62f95547b0c8e822398f717f2"
   },
   {
     "ruta": "backend/src/main/resources/db/migration/V1__schema.sql",
@@ -1450,9 +1450,19 @@
     "sha256": "a8ad007e8ff82bfc840387c6295e1979be2f08d3a4dea0817038d57b59461a22"
   },
   {
+    "ruta": "backend/src/main/resources/db/migration/V3__postgres_contract_alignment.sql",
+    "lineas": 6,
+    "sha256": "aabdda8b86c532af20a838b6ba85f637464210384482a50b077df905983c5970"
+  },
+  {
     "ruta": "backend/src/test/java/com/techsupply/erp/ErpApplicationTests.java",
-    "lineas": 13,
-    "sha256": "a2ec07d0efdf8bb8fec4d5721b4083f2f8f10a899b58fea8f1b35b469fd92fe6"
+    "lineas": 14,
+    "sha256": "9b997aa03637360d6bc328ec853c73aa2de6a8a5237a09893a89a845116702a7"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/PostgresTestSupport.java",
+    "lineas": 18,
+    "sha256": "ba3bb0d737bf5e12ec84f77b6ec85a802fbaaf2fb6bfd558d4a20ad54b34c0c1"
   },
   {
     "ruta": "backend/src/test/java/com/techsupply/erp/compras/service/OrdenCompraServiceTest.java",
@@ -1511,8 +1521,8 @@
   },
   {
     "ruta": "backend/src/test/java/com/techsupply/erp/nexus/NexusFlowIntegrationTest.java",
-    "lineas": 106,
-    "sha256": "fc08dce9c474d86c26abc2d10e5e02019d87df13387ce586698ee33de8164bf3"
+    "lineas": 129,
+    "sha256": "62ef9f3b8f57e32bb6d1440f2af5e87a84d83a8eb0a811e2be3d897749be9aec"
   },
   {
     "ruta": "backend/src/test/java/com/techsupply/erp/reportes/service/PdfExportServiceTest.java",
@@ -1593,6 +1603,11 @@
     "ruta": "backend/src/test/java/com/techsupply/erp/ventas/service/OrdenVentaServiceTest.java",
     "lineas": 224,
     "sha256": "bbc176e558c4e22f2c6704361eecfd53b2165f0b072bf6f3c86aa7e113bc355b"
+  },
+  {
+    "ruta": "compose.yaml",
+    "lineas": 19,
+    "sha256": "e8cc7a29d374f6848958f988928f4ded80fee4a730ea3ab51443fc00192493c4"
   },
   {
     "ruta": "diagramas/README.md",
@@ -1731,8 +1746,8 @@
   },
   {
     "ruta": "diagramas/despliegue/01-local.puml",
-    "lineas": 45,
-    "sha256": "b3fbde6444ec7a7c9703c88b08aa2583a30ad9eea224202270fe45247620893b"
+    "lineas": 47,
+    "sha256": "84113ed090035b067e4a2bc803a5ff0b05d3ed6be9f205664b2b4c95f321c34e"
   },
   {
     "ruta": "diagramas/despliegue/02-objetivo.puml",
@@ -1757,7 +1772,7 @@
   {
     "ruta": "diagramas/implementacion/01-componentes.puml",
     "lineas": 30,
-    "sha256": "3255e2931465a95ce370c6f2fadc0a38c1ebef13d7b95c61df621008996bcaa1"
+    "sha256": "31c47d28e4cd66e17f090ee8c10aa5b7cae9173bc57e9595777aa7df43c51364"
   },
   {
     "ruta": "diagramas/implementacion/02-modulos.puml",
@@ -1772,7 +1787,7 @@
   {
     "ruta": "diagramas/logica/01-capas.puml",
     "lineas": 79,
-    "sha256": "61be940658561f45f0749f1bdee5a1109486232d20aadb4e8fb9220bce8903aa"
+    "sha256": "8d5fbb19e924290fd64c96f5915bef7834288b5e1b7e5ed8c3ad0f48dd6ecce0"
   },
   {
     "ruta": "diagramas/logica/02-paquetes.puml",
@@ -1782,42 +1797,42 @@
   {
     "ruta": "diagramas/procesos/01-autenticacion.puml",
     "lineas": 43,
-    "sha256": "47a86f2de1a603dc40792caad87b309a5387b019a202532f5bdf9b4d247fd797"
+    "sha256": "ae3a983aa2ce6febc657a1753a73267795562fe6a41fae102384fb70cc346667"
   },
   {
     "ruta": "diagramas/procesos/02-compra-recepcion.puml",
     "lineas": 48,
-    "sha256": "e4b62e78f3fd20a265f9b46e5d27eb3a45408f7d5ec41d02d3e5439b34cb8176"
+    "sha256": "709a083b89e692ee06998b4725213d5224cf0a79941cf366b1bdcde0bc051662"
   },
   {
     "ruta": "diagramas/procesos/03-reserva-venta.puml",
     "lineas": 45,
-    "sha256": "22aa9c86036906146ca20560feb3c33eb0172f4d395925e9458d5cadae07237a"
+    "sha256": "70db1f09d3f0983ab4517d8b9e699eb49d50eea23793918fe854417c97abd54b"
   },
   {
     "ruta": "diagramas/procesos/04-despacho-atomico.puml",
     "lineas": 50,
-    "sha256": "1e30346662fa90beebd78be00f4bdc573b9be45e83ebb0eca587878d48154576"
+    "sha256": "d0b458a45bc2caa6af6e3049edce2032a8e8cc859a8477d3228c0b826de4fd99"
   },
   {
     "ruta": "diagramas/procesos/05-conteo.puml",
     "lineas": 37,
-    "sha256": "566f24d9d997808fe1e09ba9dfafb4531fc5cd1401254f067d7fc59e0fee7299"
+    "sha256": "4bb1373c5feb18813321899df9965f264f7d92e73b006f66e765e144330375ba"
   },
   {
     "ruta": "diagramas/procesos/06-nomina.puml",
     "lineas": 44,
-    "sha256": "dfce13417629fc36d1d7b95b94160502b6d93ce118dd99b898c4959f03c120b5"
+    "sha256": "72a830b72ebbb3c60ff59dadde4d54cf3c9d6ca5f626334ebb8a01922a022175"
   },
   {
     "ruta": "diagramas/procesos/07-reportes.puml",
     "lineas": 43,
-    "sha256": "ee3be9bc0bc05a59c1445e2d39620a508ba1556bd84cee3925298d18ab33944a"
+    "sha256": "aae8cfeb433132622db95ccfd8b353679e05e8eb1057de80d88c02dcfa4854c6"
   },
   {
     "ruta": "diagramas/procesos/08-portal.puml",
     "lineas": 38,
-    "sha256": "1656999e5ea88c610e517a5ae6c4fa8824ec9a9c586923039eb8dc6180c18884"
+    "sha256": "cd0230e765358720f5f2b23ca6ed9e94f3bd37d3e7b79b5bd426d07216ae4ad0"
   },
   {
     "ruta": "docs/01-requisitos/casos-de-uso.md",
@@ -1837,17 +1852,17 @@
   {
     "ruta": "docs/01-requisitos/srs.md",
     "lineas": 52,
-    "sha256": "6666829cbb8a25a60e2c8139528c865d03e4d16f09cef61a8fc58e5d3742da52"
+    "sha256": "e2c92bd4ea480b26ce4146857d35983f23cd0ad82aa280704f15b081ba157b15"
   },
   {
     "ruta": "docs/02-vistas/despliegue.md",
-    "lineas": 13,
-    "sha256": "ff25e8ff13784229296e6bac0bf26ed4d84b0198d077703fc2969bb022678361"
+    "lineas": 11,
+    "sha256": "c90996a55683a0da7950f136667bc7c97253de5415457f61ea9ae0182e3d5149"
   },
   {
     "ruta": "docs/02-vistas/implementacion.md",
     "lineas": 29,
-    "sha256": "3e03454c47b3fe7c598710546c62720889f9cc729e00e1419cc0f256b4c4a087"
+    "sha256": "185b9c71376cf16c34d90e5ada9151ac8506d934e3dd64038174013ef421a2e1"
   },
   {
     "ruta": "docs/02-vistas/logica.md",
@@ -1872,22 +1887,22 @@
   {
     "ruta": "docs/04-arquitectura/adr.md",
     "lineas": 17,
-    "sha256": "cf124155589fe26125c48a558e553d1bf131c563c224777db6e4beb1c01459fb"
+    "sha256": "0e1214d4b2f5caa13da466541e9594fb5921465ce4eff4fdfbb8a531ecaf9f2c"
   },
   {
     "ruta": "docs/04-arquitectura/sad.md",
     "lineas": 41,
-    "sha256": "a1963ef8c84e387713863bbf4cdee488664eaf4524b1c39d26a0ca5febb4b528"
+    "sha256": "08c8ead733cf3806459069d18a3ac34bfa1ce84331653c2d745835eac57903a7"
   },
   {
     "ruta": "docs/README.md",
-    "lineas": 17,
-    "sha256": "ef6c95c3a59f6431948fcc92576b0585d47e70ffa4f79cdde65dafbc6d457f89"
+    "lineas": 19,
+    "sha256": "21e9d8c3f27c4f13100fb24ce63ee82ceac044eee98831146eff1eb9bc84fdcd"
   },
   {
     "ruta": "docs/analisis-sistema.md",
     "lineas": 22,
-    "sha256": "2e767012d94d7ed032f42e928f52513c92878910afbd6f5b6c7f9e862d220fdd"
+    "sha256": "59c1e33b8c6e8871c1b9abb36b2a20d358b4ffcaa0bb7aa774f08cc4f3d0f06f"
   },
   {
     "ruta": "docs/catalogo-codigo.md",
@@ -1895,9 +1910,14 @@
     "sha256": "23e2fb83e9e60d4c43999889c60edad7c7ed9b58532fcffb3df4202a1eff993a"
   },
   {
+    "ruta": "docs/evidencia/migracion-postgresql.json",
+    "lineas": 9,
+    "sha256": "6f699f98d828e8c99b5c174116ce76a53e4e339afbaca05648fbb5e79cbd9180"
+  },
+  {
     "ruta": "docs/evidencia/pruebas-java.json",
-    "lineas": 276,
-    "sha256": "cdd0b204a1ed1555a7f79bd5b5c4bfa247533b862e395f4ecca0e151afeb9465"
+    "lineas": 277,
+    "sha256": "1ad9d203c0f4338892267183b390b319e608c3f9427975f82e37cf86d211522d"
   },
   {
     "ruta": "docs/indice-diagramas.json",
@@ -1906,8 +1926,8 @@
   },
   {
     "ruta": "docs/manual-tecnico.md",
-    "lineas": 59,
-    "sha256": "8ec95772c0fe9cac1c30a5e1903c8d3fb03c90c083c041c87fa259281e89cbc5"
+    "lineas": 63,
+    "sha256": "bb64adca147cceb7e29540e4205a673f85581d1763bf156e71d852c4444bd1a6"
   },
   {
     "ruta": "docs/manual-usuario.md",
@@ -1915,19 +1935,24 @@
     "sha256": "4d23bc5ee962978fa8b51ae4fb47869b26916a3b0ac12cf3c24a979c77778697"
   },
   {
+    "ruta": "docs/postgresql.md",
+    "lineas": 86,
+    "sha256": "1aa21d0d1f5e568322cca3553591c62d448e772f353b57fb68a8f7c0ddc16d74"
+  },
+  {
     "ruta": "docs/presentacion.md",
     "lineas": 21,
-    "sha256": "920df10f929f06c86581e29c4193e61234ffd886433f268f651238fb43a8e384"
+    "sha256": "5428b666d962192a675a1d4371d3febe8df271891e236e6482952417f921dd50"
   },
   {
     "ruta": "docs/propuesta.md",
     "lineas": 24,
-    "sha256": "fd7a54ca622d59827db6de89690b63d796242ce74d8ed899542d576397a0ec0f"
+    "sha256": "23e493c47af7b30467afb3de3a3fd9d6790f1f4d0a9854917b81d3ebdff98955"
   },
   {
     "ruta": "docs/pruebas.md",
-    "lineas": 49,
-    "sha256": "6320d6be326b6665de1996236756165bc975d301e5cce878c324888aaa7cc361"
+    "lineas": 26,
+    "sha256": "59e0bf9dc724e537d855c8e056dd752ba58c8b852633e9cb39c1a6ab913ebbf0"
   },
   {
     "ruta": "docs/trazabilidad.md",
@@ -2105,8 +2130,23 @@
     "sha256": "634cbf33612dbf455a4cbc1ad60fbe7c33521f2019ea5344cf4e224bd77a261f"
   },
   {
-    "ruta": "scripts/verificar.sh",
+    "ruta": "scripts/migrar-h2.sh",
     "lineas": 9,
-    "sha256": "1dd1adc6c44d3090ecc18ba714bc51b671128229a46b0f4e7dcec845c243e80e"
+    "sha256": "014482878deff4a47b5bc9772a48cab65051c867f4412d97584feae2e203c44c"
+  },
+  {
+    "ruta": "scripts/postgres.sh",
+    "lineas": 34,
+    "sha256": "47a96a32eb20343c6b5692e54e3fbbfd5f4734ff5ea347b83d95eaeb362046be"
+  },
+  {
+    "ruta": "scripts/verificar.sh",
+    "lineas": 13,
+    "sha256": "e170548f5c825beee1837081dca45e2a9da904ab9b94846dde8f9e4b25250128"
+  },
+  {
+    "ruta": "tools/H2ToPostgres.java",
+    "lineas": 84,
+    "sha256": "d71d13c213bcf0994e17c23231c9b2c70252c1153bcf2ebd18d27c5938eb3401"
   }
 ]

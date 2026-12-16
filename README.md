@@ -2,7 +2,7 @@
 
 Sistema de gestión empresarial para una distribuidora de componentes electrónicos y suministros de TI. Integra compras, inventario, ventas, finanzas y recursos humanos en una plataforma web con control de acceso y trazabilidad.
 
-Desarrollado con **Java 21 + Spring Boot** y **React + TypeScript**, funciona con datos locales persistentes y puede ejecutarse sin instalar un servidor de base de datos externo.
+Desarrollado con **Java 21 + Spring Boot** y **React + TypeScript**, utiliza **PostgreSQL** como base de datos, con migraciones Flyway y datos persistentes.
 
 ![Centro de operaciones de TechSupply Nexus]
 
@@ -28,7 +28,7 @@ El **flujo comercial** permite despachar y facturar un pedido en una sola transa
 | Frontend | React 19, TypeScript, Vite, Tailwind CSS, React Router y Axios |
 | Backend | Java 21, Spring Boot, Spring MVC y Spring Data JPA |
 | Seguridad | Spring Security, JWT y BCrypt |
-| Persistencia local | H2 embebido en archivo |
+| Persistencia | PostgreSQL y Flyway |
 | API | OpenAPI y Swagger UI |
 | Documentos | OpenPDF y exportación CSV |
 | Pruebas | JUnit, Mockito, MockMvc y JaCoCo |
@@ -39,13 +39,23 @@ El **flujo comercial** permite despachar y facturar un pedido en una sola transa
 - JDK **21**, con `JAVA_HOME` y `PATH` configurados.
 - Maven **3.9 o superior**.
 - Node.js **20.19 o superior** y npm.
+- PostgreSQL instalado, o Docker con Compose para el servicio de base de datos.
 - Acceso a internet para descargar dependencias durante la primera instalación.
 
-Después de instalar las dependencias, la demostración utiliza datos locales. No requiere Docker, Supabase, PostgreSQL ni un archivo `.env` para iniciar.
+PostgreSQL puede ejecutarse localmente; no requiere una cuenta cloud. Copia `.env.example` como `.env` para configurar la conexión.
 
 ## Instalación y ejecución
 
 Clona este repositorio o descarga su contenido y abre una terminal en su carpeta raíz. Los comandos siguientes suponen que allí se encuentran `backend/` y `frontend/`.
+
+### 0. Iniciar PostgreSQL
+
+```bash
+cp .env.example .env
+./scripts/postgres.sh start
+```
+
+El script utiliza PostgreSQL instalado y crea una instancia propia en `127.0.0.1:5433`. Como alternativa, usa `docker compose up -d postgres` en lugar del script. Consulta la [guía de PostgreSQL](docs/postgresql.md), incluida la transferencia de datos H2 antes del primer arranque si tienes datos que conservar.
 
 ### 1. Iniciar el backend
 
@@ -97,15 +107,11 @@ Las cuentas y el secreto predeterminado de firma son exclusivos del entorno de d
 
 El primer arranque prepara sedes, un almacén, proveedores, clientes, productos con existencias, empleados, cuentas contables, periodos y presupuestos.
 
-Los cambios se guardan en:
+Los cambios se guardan en la base PostgreSQL `nexus`. La instancia nativa utiliza `backend/data/postgres/`; Docker utiliza el volumen `postgres_data`. Los datos se conservan entre reinicios.
 
-```text
-backend/data/nexus.mv.db
-```
+Para detener la instancia nativa: `./scripts/postgres.sh stop`. Utiliza `pg_dump` para respaldos lógicos. No elimines el directorio o volumen de PostgreSQL para reiniciar la aplicación.
 
-Al reiniciar, los datos se conservan. Ejecuta una sola instancia del backend sobre ese archivo. Para respaldar o comenzar una demostración nueva, detén el backend y copia o mueve la carpeta `backend/data/` antes de volver a iniciarlo.
-
-Los datos de ejecución, las dependencias y los archivos compilados están excluidos mediante `.gitignore`.
+La [herramienta de migración](docs/postgresql.md#transferir-los-datos-h2-existentes) permite transferir datos desde H2 conservando el archivo de origen. Los secretos y nuevos datos de ejecución se excluyen mediante `.gitignore`.
 
 ## Recorrido de demostración
 
@@ -131,7 +137,7 @@ Casos de uso y servicios de negocio
         ↓
 Repositorios / Spring Data JPA
         ↓
-Persistencia local / H2
+Persistencia / PostgreSQL
 ```
 
 La documentación sigue el modelo **4+1**: vistas lógica, de procesos, de implementación y de despliegue, unificadas mediante casos de uso. Incluye **54 casos de uso** y **43 diagramas** con fuentes `.puml` y representaciones SVG/PNG.
@@ -164,7 +170,8 @@ Consulta la [guía de API](api/README.md) y el [contrato OpenAPI incluido](api/o
 Desde la raíz del repositorio:
 
 ```bash
-# Pruebas Java y reporte de cobertura
+# Pruebas Java sobre una base PostgreSQL dedicada y reporte de cobertura
+# Crear nexus_test antes de ejecutar; ver docs/postgresql.md
 mvn -f backend/pom.xml verify
 
 # Comprobación TypeScript y build de React
@@ -177,9 +184,9 @@ En macOS o Linux puedes ejecutar ambas comprobaciones con:
 ./scripts/verificar.sh
 ```
 
-El script presupone que las dependencias del frontend ya están instaladas.
+El script presupone que PostgreSQL está iniciado, la base `nexus_test` existe y las dependencias del frontend están instaladas. Los tests crean esquemas aislados; no usan la base operativa.
 
-La ejecución documentada del **16 de diciembre de 2026** registró **118 pruebas aprobadas**, sin fallos ni errores, y **73.91% de cobertura de líneas**. Consulta el [reporte de pruebas](docs/pruebas.md) y su [evidencia](docs/evidencia/pruebas-java.json).
+La ejecución documentada del **16 de diciembre de 2026** registró **120 pruebas aprobadas**, sin fallos ni errores, y **73.96% de cobertura de líneas**. Consulta el [reporte de pruebas](docs/pruebas.md) y su [evidencia](docs/evidencia/pruebas-java.json).
 
 Los reportes regenerados se encuentran en `backend/target/surefire-reports/` y `backend/target/site/jacoco/index.html`. Los artefactos de compilación se generan en `backend/target/` y `frontend/dist/`.
 
@@ -198,7 +205,10 @@ PLANTUML_JAR=/ruta/plantuml.jar ./scripts/diagramas.sh
 ├── api/           Contrato OpenAPI y ejemplos
 ├── diagramas/     Fuentes PlantUML, SVG, PNG y atlas visual
 ├── docs/          Requisitos, arquitectura, manuales y evidencias
-├── scripts/       Arranque, verificación y render de diagramas
+├── scripts/       PostgreSQL, migración, arranque y verificación
+├── tools/         Transferencia transaccional H2 → PostgreSQL
+├── compose.yaml   Servicio PostgreSQL para Docker
+├── .env.example   Variables de desarrollo
 └── README.md
 ```
 
@@ -211,6 +221,7 @@ PLANTUML_JAR=/ruta/plantuml.jar ./scripts/diagramas.sh
 | [Especificación de requisitos](docs/01-requisitos/srs.md) | Requisitos y criterios de aceptación |
 | [Casos de uso](docs/01-requisitos/casos-de-uso.md) | Escenarios, reglas y límites |
 | [Trazabilidad](docs/trazabilidad.md) | Relación entre requisitos, código y pruebas |
+| [PostgreSQL y migración](docs/postgresql.md) | Configuración, transferencia, pruebas y respaldos |
 | [Manual técnico](docs/manual-tecnico.md) | Instalación, configuración y mantenimiento |
 | [Manual de usuario](docs/manual-usuario.md) | Procedimientos por módulo y capturas |
 | [Guion de presentación](docs/presentacion.md) | Recorrido de demostración y defensa del diseño |
