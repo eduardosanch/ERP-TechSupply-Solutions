@@ -117,8 +117,7 @@ Los datos de ejecución, las dependencias y los archivos compilados están exclu
 6. Revisa la factura en **Ventas y pedidos**, registra un cobro y consulta **Finanzas**.
 7. Explora compras, conteos, asistencia, vacaciones, nómina y reportes.
 
-![Pedido despachado desde el flujo comercial](docs/capturas/02-flujo-comercial.jpg)
-
+![Pedido despachado desde el flujo comercial]
 ## Arquitectura y diseño
 
 El sistema utiliza un **monolito modular**, organizado por dominio, con una capa de aplicación que coordina operaciones entre módulos.
