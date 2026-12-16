@@ -231,3 +231,7 @@ PLANTUML_JAR=/ruta/plantuml.jar ./scripts/diagramas.sh
 La implementación es académica. Las facturas, los cálculos de nómina y los reportes fiscales no constituyen documentos certificados ni realizan operaciones con servicios fiscales o bancarios externos.
 
 Las devoluciones completas, los canales externos de notificación y algunas automatizaciones permanecen identificados como capacidades parciales o previstas. El estado de cada escenario está documentado en los casos de uso. Las pruebas locales no acreditan por sí solas disponibilidad productiva ni capacidad para 200 usuarios simultáneos.
+
+## Documentos PDF
+
+La [carpeta de entregables PDF](output/pdf/README.md) contiene la documentación consolidada, los manuales de usuario y técnico y la presentación. Las fuentes Markdown y PlantUML siguen disponibles para edición.

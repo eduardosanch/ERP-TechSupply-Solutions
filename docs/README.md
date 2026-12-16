@@ -17,3 +17,7 @@ Todos los [diagramas](../diagramas/README.md) están disponibles como fuentes `.
 `inventario-proyecto.json` contiene rutas, líneas y hashes de los archivos textuales del proyecto. Excluye dependencias, compilados, credenciales y temporales. `indice-diagramas.json` inventaría los artefactos UML.
 
 [Guía PostgreSQL y transferencia de datos](postgresql.md).
+
+## Edición PDF
+
+Consulta los [cuatro documentos PDF](../output/pdf/README.md), con índice, capturas y diagramas. La presentación utiliza formato panorámico.

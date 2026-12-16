@@ -11,3 +11,8 @@ frontend/dist/
 *.tsbuildinfo
 *.log
 .DS_Store
+
+# Entorno de exportación documental
+.venv-pdf/
+__pycache__/
+*.pyc
