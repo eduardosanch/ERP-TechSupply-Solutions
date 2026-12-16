@@ -4,7 +4,7 @@ Sistema de gestión empresarial para una distribuidora de componentes electróni
 
 Desarrollado con **Java 21 + Spring Boot** y **React + TypeScript**, funciona con datos locales persistentes y puede ejecutarse sin instalar un servidor de base de datos externo.
 
-![Centro de operaciones de TechSupply Nexus](docs/capturas/01-centro-operaciones.jpg)
+![Centro de operaciones de TechSupply Nexus]
 
 ## Funcionalidades
 
