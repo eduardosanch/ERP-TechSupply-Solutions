@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: techsupply-nexus
+  profiles:
+    default: local
+  jpa:
+    open-in-view: false
+  flyway:
+    enabled: false
+server:
+  port: ${PORT:8082}
+  address: 127.0.0.1
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+app:
+  jwt:
+    secret: ${JWT_SECRET:nexus-local-demo-secret-change-for-deployment-2026}
+    expiration-ms: 28800000

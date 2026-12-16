@@ -1,0 +1,77 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor #FCFDF9
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 12
+skinparam ArrowColor #5C7950
+skinparam classBackgroundColor #F0F4E7
+skinparam classBorderColor #66805A
+skinparam packageBackgroundColor #F8FAF3
+skinparam packageBorderColor #A0B48A
+skinparam componentBackgroundColor #EAF0DC
+skinparam actorBorderColor #47653A
+skinparam usecaseBackgroundColor #EFF4E3
+skinparam sequenceParticipantBackgroundColor #E7EED9
+skinparam sequenceLifeLineBorderColor #A0B48A
+title TechSupply Nexus · Finanzas / clases de dominio
+hide empty members
+class PeriodoContable <<entity>> {
+ - id: UUID
+ - anio: Integer
+ - mes: Integer
+ - estado: String
+}
+class PresupuestoDepartamento <<entity>> {
+ - id: UUID
+ - departamentoId: UUID
+ - anio: Integer
+ - mes: Integer
+ - montoAsignado: BigDecimal
+ - montoComprometido: BigDecimal
+ - montoEjercido: BigDecimal
+}
+class CuentaContable <<entity>> {
+ - id: UUID
+ - codigo: String
+ - nombre: String
+ - tipo: String
+ - naturaleza: String
+ - nivel: Integer
+ - cuentaPadreId: UUID
+ - activo: boolean
+}
+class DetalleAsiento <<entity>> {
+ - id: UUID
+ - asientoId: UUID
+ - cuentaId: UUID
+ - debe: BigDecimal
+ - haber: BigDecimal
+ - descripcion: String
+}
+class PagoProveedor <<entity>> {
+ - id: UUID
+ - cuentaPorPagarId: UUID
+ - usuarioId: UUID
+ - monto: BigDecimal
+ - metodoPago: String
+ - referencia: String
+ - fechaPago: Instant
+ - idempotencyKey: String
+}
+class AsientoContable <<entity>> {
+ - id: UUID
+ - numeroPoliza: String
+ - periodoId: UUID
+ - documentoOrigenId: UUID
+ - usuarioId: UUID
+ - fecha: Instant
+ - concepto: String
+ - esAutomatico: boolean
+}
+AsientoContable "1" <-- "0..*" DetalleAsiento : asientoId (UUID)
+CuentaContable "1" <-- "0..*" DetalleAsiento : cuentaId (UUID)
+note "Los atributos corresponden a clases Java reales.\nLas relaciones por UUID son referencias lógicas;\nno implican un objeto JPA anidado." as Nota
+
+@enduml

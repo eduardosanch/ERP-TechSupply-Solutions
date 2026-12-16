@@ -1,0 +1,71 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor #FCFDF9
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 12
+skinparam ArrowColor #5C7950
+skinparam classBackgroundColor #F0F4E7
+skinparam classBorderColor #66805A
+skinparam packageBackgroundColor #F8FAF3
+skinparam packageBorderColor #A0B48A
+skinparam componentBackgroundColor #EAF0DC
+skinparam actorBorderColor #47653A
+skinparam usecaseBackgroundColor #EFF4E3
+skinparam sequenceParticipantBackgroundColor #E7EED9
+skinparam sequenceLifeLineBorderColor #A0B48A
+title TechSupply Nexus · clases de aplicación
+hide empty members
+interface DespachoCompletoUseCase {
+ + despachar(request: RemisionRequest, ip: String): DespachoCompletoResult
+}
+class FlujoComercialService {
+ - ordenes: OrdenVentaRepository
+ - remisiones: RemisionRepository
+ - facturas: FacturaRepository
+ - despacho: DespachoFacturacionService
+ - auth: AuthPort
+ - almacenes: AlmacenRepository
+ + despachar(request: RemisionRequest, ip: String): DespachoCompletoResult
+}
+class FlujoComercialController {
+ - flujo: DespachoCompletoUseCase
+ - contexto: ContextoComercialService
+ + despachar(request, http): DespachoCompletoResult
+ + contexto(): Map
+}
+class ContextoComercialService {
+ + consultar(): Map
+}
+class DespachoCompletoResult <<record>> {
+ + remision: RemisionResponse
+ + factura: FacturaResponse
+ + recuperado: boolean
+}
+class DespachoFacturacionService {
+ + crearRemision(request, ip): RemisionResponse
+ + emitirFactura(request, ip): FacturaResponse
+}
+interface AuthPort
+interface OrdenVentaRepository
+interface FacturaRepository
+interface AlmacenRepository
+interface RemisionRepository
+FlujoComercialService ..|> DespachoCompletoUseCase
+FlujoComercialController --> DespachoCompletoUseCase
+FlujoComercialController --> ContextoComercialService
+FlujoComercialService --> DespachoFacturacionService
+FlujoComercialService --> AlmacenRepository
+FlujoComercialService --> AuthPort
+FlujoComercialService --> OrdenVentaRepository
+FlujoComercialService --> FacturaRepository
+FlujoComercialService --> RemisionRepository
+FlujoComercialService ..> DespachoCompletoResult
+note bottom of FlujoComercialService
+Frontera de transacción Nexus
+Recuperación por identidad de orden
+Alcance validado incluso en reintentos
+end note
+
+@enduml

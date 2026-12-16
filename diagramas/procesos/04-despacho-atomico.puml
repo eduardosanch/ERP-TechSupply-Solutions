@@ -1,0 +1,50 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor #FCFDF9
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 12
+skinparam ArrowColor #5C7950
+skinparam classBackgroundColor #F0F4E7
+skinparam classBorderColor #66805A
+skinparam packageBackgroundColor #F8FAF3
+skinparam packageBorderColor #A0B48A
+skinparam componentBackgroundColor #EAF0DC
+skinparam actorBorderColor #47653A
+skinparam usecaseBackgroundColor #EFF4E3
+skinparam sequenceParticipantBackgroundColor #E7EED9
+skinparam sequenceLifeLineBorderColor #A0B48A
+title TechSupply Nexus · Nueva operación Nexus: despacho atómico
+actor Almacen
+participant OperacionesPage as UI
+participant FlujoComercialController as API
+participant DespachoCompletoUseCase as Port
+participant FlujoComercialService as Flow
+participant DespachoFacturacionService as Sell
+database H2
+Almacen -> UI : despachar y facturar
+UI -> API : POST /nexus/despachos
+API -> Port : despachar(request, ip)
+Port -> Flow : implementación
+Flow -> Flow : permisos REMISION + FACTURA
+Flow -> H2 : bloquear orden + verificar sede
+alt documentos existentes
+ H2 --> Flow : remisión y factura
+ Flow --> UI : resultado recuperado
+else orden pendiente
+ group transacción única
+  Flow -> Sell : crearRemision(request, ip)
+  Sell -> H2 : salida física + liberar reserva + envío
+  Flow -> Sell : emitirFactura(ordenId, ip)
+  Sell -> H2 : factura + crédito a saldo + asiento
+  Sell -> H2 : auditoría
+ end
+ Flow --> UI : remisión + factura
+end
+note over Flow,H2
+Cualquier fallo provoca rollback de toda la operación.
+No se requiere una clave adicional: la orden identifica el efecto.
+end note
+
+@enduml

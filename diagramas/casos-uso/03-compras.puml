@@ -1,0 +1,45 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor #FCFDF9
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 12
+skinparam ArrowColor #5C7950
+skinparam classBackgroundColor #F0F4E7
+skinparam classBorderColor #66805A
+skinparam packageBackgroundColor #F8FAF3
+skinparam packageBorderColor #A0B48A
+skinparam componentBackgroundColor #EAF0DC
+skinparam actorBorderColor #47653A
+skinparam usecaseBackgroundColor #EFF4E3
+skinparam sequenceParticipantBackgroundColor #E7EED9
+skinparam sequenceLifeLineBorderColor #A0B48A
+title TechSupply Nexus · Abastecimiento / casos de uso
+left to right direction
+actor "Compras" as Actor
+rectangle "Nexus / Abastecimiento" {
+ usecase "UC-10\nGenerar requisición de compra manual" as UC10
+ usecase "UC-11\nGenerar requisición automática por umbral mínimo" as UC11
+ usecase "UC-12\nAprobar requisición de compra (validando presupuesto)" as UC12
+ usecase "UC-13\nGenerar orden de compra con trazabilidad" as UC13
+ usecase "UC-14\nConsultar histórico de precios y rendimiento de proveedor" as UC14
+ usecase "UC-15\nVerificar y recibir bienes contra orden (cantidad, calidad, precio)" as UC15
+ usecase "UC-16\nGestionar devoluciones a proveedores" as UC16
+ usecase "UC-17\nRegistrar cuenta por pagar automática" as UC17
+}
+Actor --> UC10
+Actor --> UC11
+Actor --> UC12
+Actor --> UC13
+Actor --> UC14
+Actor --> UC15
+Actor --> UC16
+Actor --> UC17
+UC15 ..> UC17 : <<include>>
+note bottom of UC11
+Diseño objetivo: temporizador
+Demo: detección al operar inventario
+end note
+
+@enduml

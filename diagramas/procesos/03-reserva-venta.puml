@@ -1,0 +1,45 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor #FCFDF9
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 12
+skinparam ArrowColor #5C7950
+skinparam classBackgroundColor #F0F4E7
+skinparam classBorderColor #66805A
+skinparam packageBackgroundColor #F8FAF3
+skinparam packageBorderColor #A0B48A
+skinparam componentBackgroundColor #EAF0DC
+skinparam actorBorderColor #47653A
+skinparam usecaseBackgroundColor #EFF4E3
+skinparam sequenceParticipantBackgroundColor #E7EED9
+skinparam sequenceLifeLineBorderColor #A0B48A
+title TechSupply Nexus · Confirmación de venta
+actor Vendedor
+participant OperacionesPage as UI
+participant VentasController as API
+participant OrdenVentaService as Sale
+database H2
+Vendedor -> UI : productos, cantidades, cliente, almacén
+UI -> API : POST /ventas/ordenes + idempotencyKey
+API -> Sale : crear(request, ip)
+group transacción de reserva
+ Sale -> H2 : buscar resultado previo de clave
+ alt reintento con misma solicitud
+  H2 --> Sale : orden existente
+ else solicitud nueva
+  Sale -> H2 : productos + precios de servidor
+  Sale -> H2 : bloquear stock y cliente
+  Sale -> Sale : validar disponibilidad y crédito
+  Sale -> H2 : orden + detalles + reservas
+  Sale -> H2 : crédito comprometido + auditoría
+ end
+end
+Sale --> UI : orden CONFIRMADA
+note right of H2
+El inventario físico no disminuye
+en la confirmación.
+end note
+
+@enduml

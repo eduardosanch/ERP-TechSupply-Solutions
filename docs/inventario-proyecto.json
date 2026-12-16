@@ -1,0 +1,2112 @@
+[
+  {
+    "ruta": "README.md",
+    "lineas": 56,
+    "sha256": "b4edf68c72d50a23b23f8290bc33ed7033256afe2298b5daf8330f9240a99f93"
+  },
+  {
+    "ruta": "api/README.md",
+    "lineas": 70,
+    "sha256": "0202ffdbb9102d4c95f21df7386ad5bb7fdccb5abc3bb702ec28b49943cad4b1"
+  },
+  {
+    "ruta": "api/openapi.json",
+    "lineas": 8873,
+    "sha256": "fa02f5dddd768cea49c0a691813448e1c6759b7e424ad0a7511588cfb2bd48d5"
+  },
+  {
+    "ruta": "backend/pom.xml",
+    "lineas": 135,
+    "sha256": "63b8fb2a2290a9e0b1e91143f33024c3c024f291aa7d7172c5eb952c71b2bab7"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ErpApplication.java",
+    "lineas": 13,
+    "sha256": "40a82a437f76f184f736e441726a607199559cfbdbdf0d12a7ead4ba9a110fe3"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/ComprasController.java",
+    "lineas": 122,
+    "sha256": "aa15d354f7435160449486dd462f8a50c26e492c9e71316cdd864d9e75cbf83f"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/CuentaPorPagarResponse.java",
+    "lineas": 15,
+    "sha256": "05777152a3798acf127037b6fc5dad68ca09b95b5b6bfb30b903698f79a73f72"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/DetalleOrdenCompraRequest.java",
+    "lineas": 15,
+    "sha256": "7e7f14798c3763b1d7a82da615e9e148a27708caa8948ffeeffaa7b2cee9486b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/DetalleOrdenCompraResponse.java",
+    "lineas": 12,
+    "sha256": "588463d41a553c7a7a4fc157970db811c2f32160847187cf6b81daf442e9fb67"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/DetalleRecepcionRequest.java",
+    "lineas": 16,
+    "sha256": "9f14eeec590c1d9d403f01bf0d89e2fd8bf9e0391ff1c44d61314f579b645833"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/DetalleRecepcionResponse.java",
+    "lineas": 14,
+    "sha256": "fdb884da1f222312dc08f1c0334046f30ab4071d3af291563a129d560215badb"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/DetalleRequisicionRequest.java",
+    "lineas": 10,
+    "sha256": "b0f7e7d46d6a8ed0fde51cfff2853adf33fa2c8aea15317a6483dd1440834b44"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/DetalleRequisicionResponse.java",
+    "lineas": 5,
+    "sha256": "af09e8efd5fec4fb02154bdc8b864094dce0a4d29f6ffef3327b6be0cfee5a27"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/OrdenCompraRequest.java",
+    "lineas": 16,
+    "sha256": "e106c5ad7fb8d7fe84132086bad6dda9c12ae16d6b0bf8d9c3f0937f788156fd"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/OrdenCompraResponse.java",
+    "lineas": 20,
+    "sha256": "a820f28e8dec9ddfc541893e65e2b40f44cdaf9b459142dcb4ab0abde7aa15d0"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/RecepcionRequest.java",
+    "lineas": 18,
+    "sha256": "8bf13ef8d1e6353e9a15f0fa5bdcf6cc8bccdc9dd4e836ad527dfae3ce6fb64d"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/RecepcionResponse.java",
+    "lineas": 18,
+    "sha256": "0947a610abf3164791ccb99c9f3aad78d1242b82f6735e8d46475bcfe821c979"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/RechazarRequisicionRequest.java",
+    "lineas": 5,
+    "sha256": "d3ea230dbe7f4c99cfaa856dd059be026955ca3a3e1a39970f276f2afd988412"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/RequisicionRequest.java",
+    "lineas": 18,
+    "sha256": "778e97af5c04f427cf49b0a3ddc2575737bb2a05ddea27b3a0c11f78dbb20389"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/api/dto/RequisicionResponse.java",
+    "lineas": 19,
+    "sha256": "683c98fc995f545574110fd25d27a57a650881b6a266d2296460440ca747bdbe"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/domain/CuentaPorPagar.java",
+    "lineas": 47,
+    "sha256": "2f4e187dbaeee2531bf124074b2f5e3bf011ed9c653a1bcbcfd7e6d2c53e47ac"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/domain/DetalleDevolucion.java",
+    "lineas": 36,
+    "sha256": "d923a6632d910c7b9d1dda236b16177dc4ad5147586e97f82a8d0292474c126c"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/domain/DetalleOrdenCompra.java",
+    "lineas": 41,
+    "sha256": "3abc4e0a2a4a9b8ce982919eaa69ac3be7653acffe5b7d6d9070c9aefaa53354"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/domain/DetalleRecepcion.java",
+    "lineas": 51,
+    "sha256": "2f0c116c14e86d789bc5ded4da43bc5157ea7581ad5b3831c884f4beb5f287ba"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/domain/DetalleRequisicion.java",
+    "lineas": 30,
+    "sha256": "02be06998387b63adb252bb11337e3cf66dfe7bdcd97ddd96203cab96d92eb9b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/domain/DevolucionProveedor.java",
+    "lineas": 46,
+    "sha256": "70e5668f990e71993ef5e12197d1e0fe3d7d7080930ffaefe898a16449a823ca"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/domain/HistorialPrecioProveedor.java",
+    "lineas": 37,
+    "sha256": "45529905362edd3e9f3eed03bb35e1d70440318d79f5a2787c1a0c327a1aa8b3"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/domain/OrdenCompra.java",
+    "lineas": 57,
+    "sha256": "3318b2331bbc639e173821740eb76c1abca4cdbaa0ec7105c399d1e19e40515d"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/domain/RecepcionBienes.java",
+    "lineas": 63,
+    "sha256": "37ec1751fcd6fc0ece516fbab7887f4eca6201b52f3a71587217d381333cfc6e"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/domain/RequisicionAutomaticaActiva.java",
+    "lineas": 28,
+    "sha256": "9295f1f3d670a84ac12b36bb35377eb18126058215f8231a6491c9f47bad7d44"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/domain/RequisicionAutomaticaActivaId.java",
+    "lineas": 29,
+    "sha256": "38a22c035c1cc4ee3579504dc905d0530a6fabb554308dae78d9b06048a223a0"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/domain/RequisicionCompra.java",
+    "lineas": 59,
+    "sha256": "928d72d560e48c8adb152b4f15a2e563c2b7011c5c56505c96da2ad57e0c3dd1"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/repository/CuentaPorPagarRepository.java",
+    "lineas": 19,
+    "sha256": "a39085b91921bbeb4c11939b1e5e8fe9af93136b685692361e508d7656ccdfe2"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/repository/DetalleDevolucionRepository.java",
+    "lineas": 11,
+    "sha256": "8254fb055a46144f9146aeed3c360b4b9154e7bf1685475129705e24e15f2a78"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/repository/DetalleOrdenCompraRepository.java",
+    "lineas": 11,
+    "sha256": "203eeb832d120f4119dbd772266da43aae556e16c018ada7a95247d59e52b86c"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/repository/DetalleRecepcionRepository.java",
+    "lineas": 12,
+    "sha256": "40f92f719242771cd11a7ba86a87920f4063b496ddd51b9e25db52bac160dfb7"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/repository/DetalleRequisicionRepository.java",
+    "lineas": 11,
+    "sha256": "308fffcd457be84fa56ff01b3024f8367b590993bf677f1516ab45d1af9b0457"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/repository/DevolucionProveedorRepository.java",
+    "lineas": 11,
+    "sha256": "ea735d9641f992419aadad73b07010fc57f9df84a62e720f66d0554e089ad714"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/repository/HistorialPrecioProveedorRepository.java",
+    "lineas": 11,
+    "sha256": "771c6ec7801d0a2e6eac61a12c0fa9b062632dd9e4e9c3cdd1146b4bd7b6493f"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/repository/OrdenCompraRepository.java",
+    "lineas": 20,
+    "sha256": "1057d3f334bf01b3142e8dbcad3cbd1d881179c1c4f59f1d7b7d70a0ef964e95"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/repository/RecepcionBienesRepository.java",
+    "lineas": 13,
+    "sha256": "a24a8b6db6d2bed8a8db4cfeed4da8253ca13ecbc5720e8fc11dd56b639edfea"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/repository/RequisicionAutomaticaActivaRepository.java",
+    "lineas": 25,
+    "sha256": "b517d5af016614c8178f00addcbd4df858f52d9c5340060644b9992e34cc89f4"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/repository/RequisicionCompraRepository.java",
+    "lineas": 12,
+    "sha256": "52cc6cbca3ba1fed3c3e992f48105cf4b6b32c1974ea35d5d66152b288fb17ae"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/service/OrdenCompraService.java",
+    "lineas": 297,
+    "sha256": "d7849c2168a201893bd1c3b75ffb42ba6b051fd2567062aae53b1a066d231d8e"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/service/RecepcionService.java",
+    "lineas": 327,
+    "sha256": "e43f0ab597bf3978b2f08a8cca9268dab39017480b1a08de54c78a38bff235ab"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/compras/service/RequisicionService.java",
+    "lineas": 260,
+    "sha256": "3de357d9d72b48e301211d97e4aaff65a6cf96d6360b0fe4886c8b4de48e4ad7"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/ContabilidadController.java",
+    "lineas": 126,
+    "sha256": "4e03e025f3da7f3c23273991f2bccb84059dba276b08c8e89e6ecf05f86965b4"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/dto/AsientoContableRequest.java",
+    "lineas": 15,
+    "sha256": "6eeb1c0ca3d6070c0b5624695ea4db9129f661dc75f5c494599f45da18da882a"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/dto/AsientoContableResponse.java",
+    "lineas": 17,
+    "sha256": "135f8461c6400a2f864b0079aa145ab97864d40188f0a330b7918ca9b0a2af37"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/dto/BalanzaLineaResponse.java",
+    "lineas": 15,
+    "sha256": "bc3079f2aa1ddf802c11d92cd6ba995de1a70e6ec7e8d645e9bcd11e6deb2d20"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/dto/CuentaContableRequest.java",
+    "lineas": 15,
+    "sha256": "a2d2da721ebeb3981e580af8f5ae758165ca27386315dc4fa295151f8c23b325"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/dto/CuentaContableResponse.java",
+    "lineas": 14,
+    "sha256": "071e12640c1767eed81605b40d0af2fcc5b1c32f679b2c0488f2d387e84897e9"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/dto/DetalleAsientoRequest.java",
+    "lineas": 13,
+    "sha256": "ae12fdb3a3e606bcb22ca6481d4b5b001c1dd6b890b261d6e0f9cbacd24e55b6"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/dto/DetalleAsientoResponse.java",
+    "lineas": 12,
+    "sha256": "9762357c20f16586488c083b06001cb771330da97182da56e6cb0e7f003041c3"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/dto/PagoProveedorRequest.java",
+    "lineas": 15,
+    "sha256": "2f524efede01b019b485744c3f1aab802e40b3b1ba728ca1bc94537d30129a5d"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/dto/PagoProveedorResponse.java",
+    "lineas": 15,
+    "sha256": "9cacd0b1fb911daafaf798581ee565108a579c4fdec299b9bbc3d88972af3a9e"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/dto/PeriodoContableRequest.java",
+    "lineas": 9,
+    "sha256": "043bd88d175e3cb943a87ae1542be93c7a25e48807887a7be3ced74caf61c40f"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/dto/PeriodoContableResponse.java",
+    "lineas": 10,
+    "sha256": "12508164912c70fc5321d92e1db362ae5bc3382bd709c44bb1b96f4bcd16636b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/dto/PresupuestoRequest.java",
+    "lineas": 15,
+    "sha256": "b80230c609b0cd9355bcd6b7565d8c02bc849223289318916819b14bab63a367"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/api/dto/PresupuestoResponse.java",
+    "lineas": 15,
+    "sha256": "d412f531bedd9ccbf22d1e41490f8d57873f29962b18e623bc0eaf6b1e8789d1"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/domain/AsientoContable.java",
+    "lineas": 57,
+    "sha256": "39e63f967c33e47d2281d752fac3d7115f6c9ca6adb193d389a51b7a606270f8"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/domain/CuentaContable.java",
+    "lineas": 50,
+    "sha256": "ca585dd75ab992e2378e150db267219231c64ca06d1667fd83d2facb3525d73e"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/domain/DetalleAsiento.java",
+    "lineas": 41,
+    "sha256": "e7eaf83bb58eb264f7eace7beccd2c282876bdcdc22eecd660bcbcd71e49fa58"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/domain/PagoProveedor.java",
+    "lineas": 58,
+    "sha256": "30695ffcc6c684d3b0622099bebe84f5e0de56b5c0fe80e03993687ef0634a96"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/domain/PeriodoContable.java",
+    "lineas": 30,
+    "sha256": "4529b686aee98227cddd40fe64f548f8c99807ac97f1b57aac1d0c5e1a36b611"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/domain/PresupuestoDepartamento.java",
+    "lineas": 46,
+    "sha256": "8c30f1b90719c7fede0b32679ec3e06729c793ae090a93e5e3fccddd6bfc9445"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/repository/AsientoContableRepository.java",
+    "lineas": 13,
+    "sha256": "6b5052daade4f4352abd4c6ab1cebb8fe6e2dc0ae4f6715686c930271a87e6da"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/repository/CuentaContableRepository.java",
+    "lineas": 15,
+    "sha256": "ff7a8a35953479e0281afd8f11512372a5a82fe19cfca3775cc83aa99920e671"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/repository/DetalleAsientoRepository.java",
+    "lineas": 12,
+    "sha256": "073275d2844f7706c8c1e57245538f2589947780f8f02831b877938f118acc73"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/repository/PagoProveedorRepository.java",
+    "lineas": 14,
+    "sha256": "cd2a0c884493f0d936688a4f9ca46116706769d0bc1287b10eb499d59ce5f6bc"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/repository/PeriodoContableRepository.java",
+    "lineas": 25,
+    "sha256": "9b532cb1e9a928857fb3af1cc0afb8abcac778964ef42176cef44ff0bd229257"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/repository/PresupuestoDepartamentoRepository.java",
+    "lineas": 28,
+    "sha256": "f1adae04dc80824924d270165ac4362ca05b9ab3450e549c26976173fb4e93b5"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/service/AsientoContableService.java",
+    "lineas": 250,
+    "sha256": "6216cd1a18955e3a42f67c6bd4ec9067ec997bee995d9a3bd6fe16fc4d81a77d"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/service/CatalogoContableService.java",
+    "lineas": 248,
+    "sha256": "7f75ac16b13d92bff62f5590694ab612b9dfa50fb09a576d52aba12d496374e7"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/service/ContabilidadIntegracionService.java",
+    "lineas": 198,
+    "sha256": "20100ebbbc3f4fab51d28b079be5e5689eddc05a9265543643551d08b1975fe5"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/contabilidad/service/TesoreriaContableService.java",
+    "lineas": 171,
+    "sha256": "cd8c336030649a720abb55e834b60aeab02daa570c455204af5dbc73a3a46f9c"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/api/InventarioController.java",
+    "lineas": 98,
+    "sha256": "b5dff5d57dc770587ff674d348328b5cb5cea5878d64bd634db377f16e7ad9f1"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/api/dto/AlertaStockResponse.java",
+    "lineas": 13,
+    "sha256": "a5546634774705056b187cd185fc0a7882d3f5848e65e97adbcb97f65b06a5ce"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/api/dto/ClasificacionAbcResponse.java",
+    "lineas": 14,
+    "sha256": "ed8eb4432ae2677cc5e3bed1d42122e67e7b02c218724d1d9f7415a7b8143dab"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/api/dto/ConteoRequest.java",
+    "lineas": 14,
+    "sha256": "a6734afd27ccede339bbe414e7ccd9c2dbd617f7e5f893cc0bb43232cfe358a7"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/api/dto/ConteoResponse.java",
+    "lineas": 16,
+    "sha256": "35dc6f28f3e23558a9a59b94817acdef6e3d03f10186f55aa5b6773ff2433c70"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/api/dto/DetalleConteoRequest.java",
+    "lineas": 10,
+    "sha256": "ade0ed78231cf88ba62f09f967f66d59f074c372191e1ba11b6daee1dbecd465"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/api/dto/DetalleConteoResponse.java",
+    "lineas": 11,
+    "sha256": "4f883cdaa06d0d94005fb1c322d7220fb2ce393979cabe1a6e33705fa4cb0d6d"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/api/dto/MovimientoRequest.java",
+    "lineas": 15,
+    "sha256": "b98ad4d6702b123423e965daab6173674d1ce523b6baba71009f017ad1917452"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/api/dto/MovimientoResponse.java",
+    "lineas": 15,
+    "sha256": "811ed126a0d32b6d614a6f0a0f7149e5357f84d777cba64ff54b020ba12571c1"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/api/dto/StockResponse.java",
+    "lineas": 14,
+    "sha256": "42812e888643f2d6e51bab200828ac497945bd2dd82976758ebbd9cdb3631ff6"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/domain/AlertaStock.java",
+    "lineas": 47,
+    "sha256": "fa7ebc3081c648c9541dd4e3f27cd924ab84fd9c8069a50cb01e680fff1ccd58"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/domain/ClasificacionAbc.java",
+    "lineas": 51,
+    "sha256": "d61707cea3de487bfd129ea17c9cbff71969d5eeeecc62760c063ec5340206f2"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/domain/ConteoCiclico.java",
+    "lineas": 48,
+    "sha256": "ef2442edf6e665edb89abe23c37a869b132dd63b0e5c2edccf76cdc5c7aa6c9a"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/domain/DetalleConteo.java",
+    "lineas": 40,
+    "sha256": "b8032ba70a435596426d703e663ea41bfd09f554cd51232358b6d00adb39296e"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/domain/MovimientoInventario.java",
+    "lineas": 57,
+    "sha256": "0211bda6f802ccaa9fbce21e5bbb395935f7a02ecd44661ceefce36d2ec3feb0"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/domain/StockAlmacen.java",
+    "lineas": 62,
+    "sha256": "f5b2d0d241cfc1f9548ef21890b295db6b6718220171a3980799db0a975ab97b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/repository/AlertaStockRepository.java",
+    "lineas": 11,
+    "sha256": "d157d56036399273a0f3618787f1a5de882e6344c3f607a923a73bbdca467c47"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/repository/ClasificacionAbcRepository.java",
+    "lineas": 12,
+    "sha256": "3c7083173f70e579a16b079e7dfbf2c12aed611fb375c18b7a2bd5fc36fc5602"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/repository/ConteoCiclicoRepository.java",
+    "lineas": 18,
+    "sha256": "28a0a445a8cd6177cc2cc640204d811d856a66c29d1c2fcd5e0229610bb6b16d"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/repository/DetalleConteoRepository.java",
+    "lineas": 11,
+    "sha256": "e985e2c58005079d8c8ef31968305a5f8301e0429b723e9ca4491a9eaaa0327c"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/repository/MovimientoInventarioRepository.java",
+    "lineas": 15,
+    "sha256": "8282bc6e6a88d983b9dbb7492ef6e218a4d4e93225b95208b8114098f7817b70"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/repository/StockAlmacenRepository.java",
+    "lineas": 31,
+    "sha256": "7fb0f3a04d66e5091766078ff8512a00eb4482623986dabe63dd4d607b2a2d0f"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/service/ConteoAbcService.java",
+    "lineas": 336,
+    "sha256": "02cf61ba7a0c1e115f433fb8c7bff3be2ea1a22471e99f2ba7925fca734bb440"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/inventario/service/StockService.java",
+    "lineas": 434,
+    "sha256": "77588e76cf2de59ec8f04a1b7045c023f1571d4c20f27345f88012c6276220fb"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/CatalogoController.java",
+    "lineas": 148,
+    "sha256": "5d5e36d0ea3501517a4fb7a53c52ecc616cbd1f9a268628582eb1b89aad28ba2"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/OrganizacionController.java",
+    "lineas": 148,
+    "sha256": "f18bb340764cd9a570a01e2c6d56524f11039da77bb9a5c954a828f30e744ac4"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/AlmacenRequest.java",
+    "lineas": 13,
+    "sha256": "2d52e83fecf828ce2d279b599b1d04584c273e5abc5914057cdc94414a50e2cd"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/AlmacenResponse.java",
+    "lineas": 5,
+    "sha256": "9c09091cff4927535cb7cd80514ba88ed4a451611dda3eb7ba24ed3b91f0f6d5"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/CategoriaRequest.java",
+    "lineas": 10,
+    "sha256": "a967e89b1e475b1f521896502e7f95a5f0df3880c63f56376e6e522248a7da00"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/CategoriaResponse.java",
+    "lineas": 5,
+    "sha256": "36efb69a0887b0dbd435669afd9e980eeaf189dc5ba67af5e3e276977bc76eaf"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/ClienteRequest.java",
+    "lineas": 14,
+    "sha256": "5092bf974ebf7471e453afc512f4fb6f90b964e87f4a527d98150ab5f29b1b3a"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/ClienteResponse.java",
+    "lineas": 19,
+    "sha256": "39ca265f816b6ef6f6f449d56b608dbc6cd31d83d305ad784a29a91e90ff770f"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/DepartamentoRequest.java",
+    "lineas": 11,
+    "sha256": "ab6cdb257ebb7186fa5cb49e494745c8f200d2074410970baf4575cf03f13519"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/DepartamentoResponse.java",
+    "lineas": 5,
+    "sha256": "9db5d60aefa2383376b895d3030d673e76b4f0fa1b329aee13972af5247fcea0"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/ProductoRequest.java",
+    "lineas": 17,
+    "sha256": "df426a804ae48d6ef631ea52dc0a19c9c34f4fdced3d80299541365dc73281dc"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/ProductoResponse.java",
+    "lineas": 20,
+    "sha256": "c89d569ba7a044c074d810470ad5f2c2bf65acec76e3e7e5b28c4fc6eefbd202"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/ProveedorRequest.java",
+    "lineas": 15,
+    "sha256": "952bbc3343696a56c44b086fcbb3df5ae387dab7d821075eed998d504e2234c9"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/ProveedorResponse.java",
+    "lineas": 18,
+    "sha256": "cc8f73b80f6900033762e68cc1fa1aed75ebfb3f1a7531a21475f84951da4b9c"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/RutaEntregaRequest.java",
+    "lineas": 14,
+    "sha256": "93e0a042dcff51b40644068c9b2d18260a02de8daee0f46f4b641e220656848b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/RutaEntregaResponse.java",
+    "lineas": 5,
+    "sha256": "6735507276f76fd37713fd83887826d9a3bf78029a697627dea11a46039671aa"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/SedeRequest.java",
+    "lineas": 11,
+    "sha256": "d2ad7b2ab47b316baec25b1b8b8b2f309b53a9c6417b90af03d3c37188a12e70"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/api/dto/SedeResponse.java",
+    "lineas": 6,
+    "sha256": "bbbb2e02ec83e1bbf1e176111829676035e0eb169dc4941bb4f68ef4abb99426"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/domain/Almacen.java",
+    "lineas": 39,
+    "sha256": "789de5b6e9d2a14a108cf30964706b23f9119f97b9909f50472916b2669909b4"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/domain/CategoriaProducto.java",
+    "lineas": 34,
+    "sha256": "b967cb2b2a0bc4ea4909ff80b8db303b83390c30fa87a9ba728fe4373a07a331"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/domain/Cliente.java",
+    "lineas": 65,
+    "sha256": "a8272a52ba7c9aa7f7af8e3ed47be34cd24361229d080d8132d8d383f7ddcf64"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/domain/Departamento.java",
+    "lineas": 29,
+    "sha256": "e0dc4a02aba18b58f218e6785f439995d7ac32876c13caf632735642ea9ad6da"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/domain/Producto.java",
+    "lineas": 70,
+    "sha256": "a1ca27bc0ab709d0869d44f2ba97ff71c3c4d9b7e96e0796f1d96ab24c4d86f0"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/domain/Proveedor.java",
+    "lineas": 60,
+    "sha256": "30ff8f6660f563d67a97e4584680b859dfb4a56efec4e9f9a2167f8f8599b140"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/domain/RutaEntrega.java",
+    "lineas": 39,
+    "sha256": "fe3a86037a97fbf4e805191de5ac606f5493b4809cc1a18bcdc65f48b4a0328c"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/domain/Sede.java",
+    "lineas": 39,
+    "sha256": "b837c49d9d93fbdb29391f5fe046089fe63c2f76b57055d8ec872b51d7589fbd"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/repository/AlmacenRepository.java",
+    "lineas": 15,
+    "sha256": "228cd2c580bfeb7800ab67fbf4ed79c3cd1d09a3e60cbf466a79d4a5f9a72a73"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/repository/CategoriaProductoRepository.java",
+    "lineas": 12,
+    "sha256": "9e3deb2dde129af2d9f5bc054ca90fa97463d40cf4e76f5588365fc30dfb2836"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/repository/ClienteRepository.java",
+    "lineas": 23,
+    "sha256": "d393470ca72ee85d98cb62da3649d0ae323a1eba2e58d5b5f35e3e717439ebf1"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/repository/DepartamentoRepository.java",
+    "lineas": 15,
+    "sha256": "527a9852212927739b3490cf281c31cbaf11f2f3d36080bf0ef27311f763f0bf"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/repository/ProductoRepository.java",
+    "lineas": 16,
+    "sha256": "af00d3bbc6e07252268cca375a50f81b1940c49d7f84ac1abf6e2df417d07f0c"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/repository/ProveedorRepository.java",
+    "lineas": 14,
+    "sha256": "47300238825c3fbb25700618833e3006de9b71cb821ec80fe60a82b2ca573044"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/repository/RutaEntregaRepository.java",
+    "lineas": 12,
+    "sha256": "22a27e09a9a15c17d475742ddbfe332238792830b45a05b9d0f767f9809ed9b7"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/repository/SedeRepository.java",
+    "lineas": 14,
+    "sha256": "0d71b8fe81f1f4b07781e1ac0a33533625b67d8ed349e96b6057ec25404630a7"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/service/CatalogoService.java",
+    "lineas": 382,
+    "sha256": "25d90d7e8cbd767057446adf55071afb1a8b0c98bce971579bfbc803794ac204"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/maestra/service/OrganizacionService.java",
+    "lineas": 391,
+    "sha256": "e78c5371a891c3053c6b7c4cd4c529f9c4e49ebee9b248d9492f1c9e9c146f24"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/nexus/api/FlujoComercialController.java",
+    "lineas": 19,
+    "sha256": "3cbb9860b4acb992f0ba3ac736b637ad5f8fa894cc9b960a62ab4abae6f74696"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/nexus/application/ContextoComercialService.java",
+    "lineas": 20,
+    "sha256": "695f621068f948f608ae5575f3b8c5be462c967fdddc723e42dfc18171fcbbd4"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/nexus/application/DespachoCompletoResult.java",
+    "lineas": 3,
+    "sha256": "61aa6c494b6d9ec185129150ab361dc12704c1bc25ea3acb007537d78cf8cb34"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/nexus/application/DespachoCompletoUseCase.java",
+    "lineas": 6,
+    "sha256": "b9fb503ef7ef51b9e432be517abcc7bd864712624f073c5d00e7f0cd59903cde"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/nexus/application/FlujoComercialService.java",
+    "lineas": 44,
+    "sha256": "1c15fe009c88ee46a4ad92f594db1cdee87112c31b83870ffceb247b0d61dfae"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/nexus/local/LocalDemoData.java",
+    "lineas": 66,
+    "sha256": "68155e0c9577345002dc0140b6c6fc3e81b3023d187eb35fe7983fc418ecda13"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/nexus/local/LocalPermissions.java",
+    "lineas": 21,
+    "sha256": "a77f4ba77d987310d49ae241f88a20cd7553c29c570ce6919fd52da30fce6402"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/api/OutboxReporteController.java",
+    "lineas": 40,
+    "sha256": "b8616985416b462b308d618bbd9991cf500b626274051f78ce0277c04da466a1"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/api/ReporteController.java",
+    "lineas": 113,
+    "sha256": "f402e3b67487881953471101a502a6f2ce2ff457e55d7ea8350578c1fe1b681c"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/api/dto/BalanceGeneralResponse.java",
+    "lineas": 16,
+    "sha256": "58166d754f06adea21eff8a2892a9a646ec8ac19ce043da950d5280f4fe02fb2"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/api/dto/ConciliacionBancariaResponse.java",
+    "lineas": 17,
+    "sha256": "74c0a0d6c4aed7f7931aed10f1f00d1a86a87dbf012dc5b75fc242c9ec6b6cfc"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/api/dto/CuentaSaldoItem.java",
+    "lineas": 10,
+    "sha256": "f033b1b6d3eb3ffda624c19ba337daa287b21af0ba243669be29b17d5765e9f4"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/api/dto/DashboardKpiResponse.java",
+    "lineas": 15,
+    "sha256": "7f6e507a7e7b0390f749c65cc6aa639416bf3c0a247392aff7f8e303b3999828"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/api/dto/EstadoResultadosResponse.java",
+    "lineas": 13,
+    "sha256": "49e5ca79b9d9019d4a725642006bd2cb18f74c880909df90bef25d871532ca5e"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/api/dto/LibroMayorCuentaResponse.java",
+    "lineas": 19,
+    "sha256": "9180ab7b936749f743afec8a04cb2d35a67d6890f9511f0ed8e85658e8d6ff08"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/api/dto/LibroMayorMovimiento.java",
+    "lineas": 16,
+    "sha256": "7b79651dc8e272af5eeab431aed30bff42f1f3c5203569ab9e6833f80862055a"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/api/dto/RentabilidadComercialResponse.java",
+    "lineas": 10,
+    "sha256": "45ecda062a27c8abed27f6cd12841a606fa8cec27236c510ff8217e4e9c5490b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/api/dto/RentabilidadItemResponse.java",
+    "lineas": 16,
+    "sha256": "a74397aac55016935120357edf3dd9205ebf8f2d70ff353df290486e8985fab1"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/api/dto/ReporteFiscalResponse.java",
+    "lineas": 13,
+    "sha256": "55a4a5869fb64a786c4a9446f05bd7743703cb7c118b943571c77f7881c23b7b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/api/dto/ReporteOperativoResponse.java",
+    "lineas": 12,
+    "sha256": "f8048ce2521e812ea7e483cb2e2b1ad5731d04ac7daabe19653b83c885567b37"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/service/PdfExportService.java",
+    "lineas": 237,
+    "sha256": "c7aed0cf45afaa6fdec84d0d5a17bfcd07421cada12db56bfb68f9530e172f8d"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/service/ReporteFinancieroService.java",
+    "lineas": 409,
+    "sha256": "fe8fa79f46f3c6f066624b9b5c122b08394885e720830b5845c2f891ca0b815f"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/reportes/service/ReporteOperativoService.java",
+    "lineas": 277,
+    "sha256": "8b96a184386e0481ca38318b2c5ae51585b287928d8bf351e5fec5789178fad3"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/RrhhController.java",
+    "lineas": 125,
+    "sha256": "29f0f1f66d55ae6d175b819ceda23a763509716804a245be3a4572ec0f44cfd0"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/dto/AsistenciaRequest.java",
+    "lineas": 17,
+    "sha256": "74c6f51a949cd430bdc66aa5a8fa1d58d5945b33cb107f5c20270b021b2aecbd"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/dto/AsistenciaResponse.java",
+    "lineas": 15,
+    "sha256": "d5d07a117291342dd1a5c52bf3340fd8700caac18e2aa5ae0f679947eb82749e"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/dto/DetalleNominaResponse.java",
+    "lineas": 15,
+    "sha256": "a29eff83aa4a8262b9df63cf050da303b10702789f03e92b36aa37fc7675b394"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/dto/EmpleadoRequest.java",
+    "lineas": 18,
+    "sha256": "5ca091736e1d407d1d53a72294ab536c454067aeb36cde60065adb24393d6bb2"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/dto/EmpleadoResponse.java",
+    "lineas": 17,
+    "sha256": "f04327501a3b29c777e43efb5ed542c97972846bdce2f21a977dfdcc954611ba"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/dto/EmpleadoUpdateRequest.java",
+    "lineas": 16,
+    "sha256": "c6f00fbf6ff63143733e280c832b8766ed19d0f1404a0b8f1b645aa387e80d31"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/dto/GenerarNominaRequest.java",
+    "lineas": 11,
+    "sha256": "27419ce5cff3532da8db34da5e157f2729866472c2424186e0543d166d79eb54"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/dto/HistorialLaboralResponse.java",
+    "lineas": 17,
+    "sha256": "bf5d5c1a4714bcc02ef5f074c3c5b5762bd3ec27a63ad91ce31e0e3328275675"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/dto/NominaResponse.java",
+    "lineas": 21,
+    "sha256": "f7f9bc6714dae9e0bec207e1ed925f035ac46d2236e3b33381d089097c79c94d"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/dto/PagarNominaRequest.java",
+    "lineas": 10,
+    "sha256": "57c5d07271c5117597949eace582e015dcb0cd708851d3c67902441682b29f8b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/dto/PagoNominaResponse.java",
+    "lineas": 15,
+    "sha256": "c3176d4cc2917fbec15cf206578e0b725d71def51f8426dfbe0250d48ca0e247"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/dto/VacacionesRequest.java",
+    "lineas": 12,
+    "sha256": "81076d92ba6054fe31cac277984e41140eb38239c5f8631d31b55469a50c79fe"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/api/dto/VacacionesResponse.java",
+    "lineas": 15,
+    "sha256": "bf5fc31b6c4646eab729b3134c594e7caa9939a3902392d139e819b483210833"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/domain/DetalleNomina.java",
+    "lineas": 46,
+    "sha256": "1a5e9a7fe88f259361681c62f1f0eb90b104c157b6a55cc0c22197ccf1373543"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/domain/Empleado.java",
+    "lineas": 51,
+    "sha256": "f73ac107a0aac4f39ab39ee5baccff672923307ea7e995ac2f903138e8e52134"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/domain/HistorialLaboral.java",
+    "lineas": 52,
+    "sha256": "dcc14c52b506b35ed810d7807d8a2e682f6da1b0eed8a39f72b0c88f25bc0e9c"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/domain/Nomina.java",
+    "lineas": 62,
+    "sha256": "b0c03e12ccbda42010e56e4feb2922cf8a4e73e2cb57a598e968149bb1443557"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/domain/PagoNomina.java",
+    "lineas": 46,
+    "sha256": "8644aefdd574c211f58576d3ba6ea1bd1c5895f39e18a0a91453d5f87327425c"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/domain/RegistroAsistencia.java",
+    "lineas": 42,
+    "sha256": "6aec134e26dc87800646da5e3b5216e0a003cc85bd510c10553031407f7158b5"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/domain/SolicitudVacaciones.java",
+    "lineas": 46,
+    "sha256": "da214e8bbb7dd2c1d0fb0c37190bb0b789c059c9c8bc39932470119c2e01c304"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/repository/DetalleNominaRepository.java",
+    "lineas": 11,
+    "sha256": "6c3c62688a010e6542429a16f5836460d7cdb2578b2b67f27ec05275114ffccf"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/repository/EmpleadoRepository.java",
+    "lineas": 22,
+    "sha256": "6b800a341001e1e875038f9f778270d434c435adfad7c6073586eb8e526bdb04"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/repository/HistorialLaboralRepository.java",
+    "lineas": 16,
+    "sha256": "21d974d025d2277597bef2f30f66d88c36de8a2d4ba0ca21cdac56e2c3e03805"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/repository/NominaRepository.java",
+    "lineas": 25,
+    "sha256": "5b1a925e47a41bc6df5872f4db97d1c436037dd2b79cbbc1ee0dab3ae41697c9"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/repository/PagoNominaRepository.java",
+    "lineas": 12,
+    "sha256": "cafa149814641d6778cf51dd94ca501bf49df25733fc91cb16fe89c4c47fba27"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/repository/RegistroAsistenciaRepository.java",
+    "lineas": 15,
+    "sha256": "61e2cec94cde2e27fc8cfd0deaf61536ceb1948a2637b35741a7d088ecc0f1c6"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/repository/SolicitudVacacionesRepository.java",
+    "lineas": 23,
+    "sha256": "e74fcbc27a46cd7cee45c768be6517db122a5e61a31c68ca83904e249d352d23"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/service/AsistenciaVacacionesService.java",
+    "lineas": 247,
+    "sha256": "732dd3daa6e6ec4832c03cfcea2ab88b4059324bf55205009a86a7c2a26e0599"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/service/EmpleadoService.java",
+    "lineas": 207,
+    "sha256": "328b4461dd4285d418b763664c7bed1a39cb847a0d1ecee6338c0ce4ea2a8954"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/rrhh/service/NominaService.java",
+    "lineas": 376,
+    "sha256": "6d55c96947f8e762fe159e7a7e1f448cbb5c02ff7f40a75e2bc37349ced3c300"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/AuthController.java",
+    "lineas": 39,
+    "sha256": "0e5f811b038c4a522843eef23b19ccd7356c4964b75b6759c113ae0b1818abcc"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/BitacoraController.java",
+    "lineas": 29,
+    "sha256": "79008a5ef6944b48b518904bb20afa5a23622d8e944743767962d2a54237a4b0"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/RolController.java",
+    "lineas": 48,
+    "sha256": "413b006b56c2b5beceabf90ccfeb46ac4ab3e526729528a0e8785273cc8684f5"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/UsuarioController.java",
+    "lineas": 60,
+    "sha256": "da39384176e5063ffa4f06430e910a94d7bfc387fdd546791906daee91692712"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/dto/BitacoraResponse.java",
+    "lineas": 17,
+    "sha256": "000c69db6c64aa24a306b3971098ed8699e47a47da760f390cf7b6bbd7a3a9e3"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/dto/CreateUsuarioRequest.java",
+    "lineas": 16,
+    "sha256": "fb0d736d86b16f9fe316eaa4e2bc9ec3f77de74f284e7e4c0595e1ca959eb641"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/dto/LoginRequest.java",
+    "lineas": 8,
+    "sha256": "27172ba7e5e08bc47c4992d2a2a6d0ceeb7edacdd63bacba68a9025b0a248a99"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/dto/LoginResponse.java",
+    "lineas": 8,
+    "sha256": "d7822dce3ce894e20865077c80eba9f742f39d893149fdca7fb685839599a11e"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/dto/PermisoResponse.java",
+    "lineas": 11,
+    "sha256": "a767543b6f3ff7596d29f4b511e7d5c36babc77e246e8b7ff1e9c4f46734c16b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/dto/RolResponse.java",
+    "lineas": 12,
+    "sha256": "e03b43fe1dfb6ce421695602f1649a817eefe1db9b6da35cb4d5a2f2b9329970"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/dto/UpdateRolPermisosRequest.java",
+    "lineas": 9,
+    "sha256": "19ac1b57afa0eceb80975f72a356fdf9fdea11beb58f23e324ecf82ba470223c"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/dto/UpdateUsuarioRequest.java",
+    "lineas": 15,
+    "sha256": "dd9c47f3da57b4e937f559c762b8d04a3f4f6c782db40a85483517a2e663f9d6"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/dto/UserInfoResponse.java",
+    "lineas": 13,
+    "sha256": "6243cb7b296df1839da0eecb4f99178687e1dad69e27b82328eeb3fdb6ee9772"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/api/dto/UsuarioResponse.java",
+    "lineas": 16,
+    "sha256": "1143e71fc54b37eaf9c58e108d758d4a0ffaa0cec6cefc63a2ffc407c7ab75cc"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/domain/Permiso.java",
+    "lineas": 34,
+    "sha256": "5107eab6fff383e9f77529ecaaf93da1ec23de39b90e7061f706b9a1017513f5"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/domain/Rol.java",
+    "lineas": 42,
+    "sha256": "2d59e97e9fae22a598fa252db092bc9448f3eb64645bc26607d7e9fb113a801f"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/domain/Usuario.java",
+    "lineas": 72,
+    "sha256": "72f7a85925e036db1df8e6ef5007d8bbcfb02d64caae8c6f224619f1d2d202d9"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/repository/PermisoRepository.java",
+    "lineas": 10,
+    "sha256": "93fe7d22e839713ab06a6ec5654b46338075a9519f7da6368d1446da6c4cadec"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/repository/RolRepository.java",
+    "lineas": 19,
+    "sha256": "ce0a30ee16e37c526efd317e5451fdec4172ad571fc09f5f2fe96a4372b94f3b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/repository/UsuarioRepository.java",
+    "lineas": 27,
+    "sha256": "f26054ac518f73f6e844ad2dc2100796b7cecbe9987ac6047be4c17a2fe20760"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/service/AuthService.java",
+    "lineas": 115,
+    "sha256": "dc77aee8dc80575f9d3d65df9427a115ca9d67fb3c6451da1e8e50170586a863"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/service/BitacoraService.java",
+    "lineas": 51,
+    "sha256": "6dcb12ffc21c6b4614b95a5f9b46bf24a4fa5144b668c53d87f2310a2152c80b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/service/RolService.java",
+    "lineas": 118,
+    "sha256": "7ab8607e994eb34d9c3aac95f2467a8b9f415ac7eab3607289d9d1a8f2710159"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/seguridad/service/UsuarioService.java",
+    "lineas": 222,
+    "sha256": "665eb2e1c1130ace23ef52f819810ad4378f06a00661af560b1dfaf3292247db"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/audit/AuditLoggerPort.java",
+    "lineas": 20,
+    "sha256": "9da6d2877b2e96fc755c5679479b930b73710488098be0b48d5ae72e8d6055a3"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/audit/AuditLoggerService.java",
+    "lineas": 57,
+    "sha256": "d31a232637fa7ecd996fd03538c451d292ca5fced0bdfa5169d6f3cc761d2ff6"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/audit/BitacoraAuditoria.java",
+    "lineas": 62,
+    "sha256": "5ffe04995c5975cc70aafa3d0c6d102f87cf74388742e2f7b568f41fb4872bd0"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/audit/BitacoraAuditoriaRepository.java",
+    "lineas": 11,
+    "sha256": "86e0ed0f1e37075a57ea3db96630e06e58ea4b8aca93fa7d5dec7dd2bae8c711"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/concurrency/BloqueoProceso.java",
+    "lineas": 10,
+    "sha256": "171bfabc34fb955c4be0ac6caf1533501b128b2374a2d223c036560701661e0f"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/concurrency/JpaNominaLock.java",
+    "lineas": 14,
+    "sha256": "864731a83032517d0537d58d893ecdad0008d53d6db3c83283e6a8906bf85464"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/concurrency/NominaLockPort.java",
+    "lineas": 3,
+    "sha256": "cae08f83d03ff9736cdb23d8fcda64e1d961acf61f1a748ae42b026fbb8f8cfc"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/config/OpenApiConfig.java",
+    "lineas": 30,
+    "sha256": "71b31b9973494b904a47841937e532fb39d2d03bea645aa2a9de4d81134e7c4c"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/crud/CrudSupport.java",
+    "lineas": 108,
+    "sha256": "293df6f85bb38b4ea78e291e34c18acc6cbb83ac4e1c86557701e44ad1d97d23"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/document/DocumentoOrigen.java",
+    "lineas": 42,
+    "sha256": "ce5cfb9d8b73838da52686ff15075b158a3d03aa5ac50579399f23e9eef473f2"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/document/DocumentoOrigenRepository.java",
+    "lineas": 21,
+    "sha256": "eda68f049b9febaeae1f6e69e5fa6638b4e13477175e9aee4fc5405957218584"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/document/DocumentoOrigenService.java",
+    "lineas": 28,
+    "sha256": "0464f0f921e4aac082365e7a0b20c6fbd0b8ca1cf879e4383ca0e387892cec5d"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/exception/BusinessException.java",
+    "lineas": 7,
+    "sha256": "758bc67a8210216762a1467b5fb0799944c5d69fd5e6b94eaa44f414b4961f0b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/exception/ForbiddenException.java",
+    "lineas": 7,
+    "sha256": "27f6e8312633323d4e7c2b08c0e3b3c22cea1754d0641ddaaa1fea5464834407"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/exception/GlobalExceptionHandler.java",
+    "lineas": 61,
+    "sha256": "3048de278d4a814feac3617c6610126081102c0ee209746e1667171682ae42e8"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/exception/ResourceNotFoundException.java",
+    "lineas": 7,
+    "sha256": "1ae5b125e451392028cdf26ab89f1041d7140e2a9b035ea9b73eff70ecf03104"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/exception/UnauthorizedException.java",
+    "lineas": 7,
+    "sha256": "296375a5975dc5fb5f94063d4c4d0e0ba00c95bd1a200363825f17b738e29578"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/outbox/domain/DocumentoGenerado.java",
+    "lineas": 40,
+    "sha256": "e3a15e900e9c4a75d61dfcf3fd9cb6f2d401af270153a6e4f5b5266504ccd071"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/outbox/domain/TareaPersistente.java",
+    "lineas": 79,
+    "sha256": "cab63b34af6e3bb12caab58643ad5aa3454d47700519bb820b1b441cad7957e6"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/outbox/repository/DocumentoGeneradoRepository.java",
+    "lineas": 11,
+    "sha256": "c499a8352b1f661d4701bf16945b1eaa5c5cd54336f257eb8b021b9d490f0e25"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/outbox/repository/TareaPersistenteRepository.java",
+    "lineas": 25,
+    "sha256": "f62c7e59d53c871591fa143f470006b6e6e815ee78d11e9992b9f8e79482a439"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/outbox/service/OutboxService.java",
+    "lineas": 104,
+    "sha256": "47bf0cff0f99e132f2d1f66eaf485d0820cb12b5c5e9a62d471b2de9b2e5775d"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/persistence/JdbcValues.java",
+    "lineas": 12,
+    "sha256": "2f8c4c9065e644e51697962b8d6980fa38e8d96a310adbf279256b92161a2e5b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/security/AuthPort.java",
+    "lineas": 16,
+    "sha256": "30490c509c553882333d7511828de970c8d5155534474f7efd9ff803acc63749"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/security/AuthPortAdapter.java",
+    "lineas": 108,
+    "sha256": "ca1febb4f26707370039e025801d663f0970271408cc8d679f26a62f8c22bd5b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/security/AuthenticatedUser.java",
+    "lineas": 23,
+    "sha256": "8d68ed624245690f5a3162b8dd26d4a56a8bc61b64da7d53312d752e11fa7f7f"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/security/JwtAuthenticationFilter.java",
+    "lineas": 76,
+    "sha256": "7aac92ed9885563bd1a0f713d6bc17d257a41863ba4d7d490a02efa27034c793"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/security/JwtProvider.java",
+    "lineas": 68,
+    "sha256": "fbfddc2ef52729fb15b02583a8b69c0b4c9e090bc8fe6fedfae0eb0fccc477f7"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/security/SecurityConfig.java",
+    "lineas": 73,
+    "sha256": "16007a008b41da863b3358c8deaedce4e88896efbdbf8fb6ea666542041e4eb1"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/validation/RfcValidator.java",
+    "lineas": 20,
+    "sha256": "7a054fd6357a4d311d105c7a7c1773e1c574a64a9f566c8841b4df6787a700ee"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/validation/ValidRfc.java",
+    "lineas": 20,
+    "sha256": "af6107ecebb7bbf50161d4e4acadd1492e624fc7c16e6c9379519badc64c4d51"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/web/PageResponse.java",
+    "lineas": 39,
+    "sha256": "e06ff2bfd6dadbdf150ade9e517222b2dda86aaa978f1fc57659097ee4f5af8a"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/shared/web/SearchSpecification.java",
+    "lineas": 35,
+    "sha256": "d1cf923fcf6bbf407ee3f878f04477d9500acbb844d75d33063a351d933f452b"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/VentasController.java",
+    "lineas": 134,
+    "sha256": "1b5841691b83fe4a9f24f2e6b2ecc40b882eb7707c08f95877260981a76df4ed"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/CotizacionRequest.java",
+    "lineas": 14,
+    "sha256": "156b45d0c500ae309895f47efb02b0ad471c7fc247ae30ac29aafa18647684d3"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/CotizacionResponse.java",
+    "lineas": 19,
+    "sha256": "8bb2372423dc77196d2b959ccc3e891b840c037ead4d63a12a4d217f7c5d8e28"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/DetalleCotizacionRequest.java",
+    "lineas": 13,
+    "sha256": "6cbb1bfcaf7baff917c5016c9bbb79a77796d331efed2b92223ba840f4dbcd87"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/DetalleCotizacionResponse.java",
+    "lineas": 12,
+    "sha256": "8a22f920309139e261355ef9ae1611783c14248b57b8b92bbf2981198a62a426"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/DetalleOrdenVentaRequest.java",
+    "lineas": 10,
+    "sha256": "db4648b6c2aa0abc275d7ca30fea90fe4c2420ad32bb3abddccf912eaeb18b94"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/DetalleOrdenVentaResponse.java",
+    "lineas": 11,
+    "sha256": "c026d54bf1cbbe9f6270724e22fd7b7f08b487491f89193737cc8a73cdde7c39"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/EnvioResponse.java",
+    "lineas": 13,
+    "sha256": "c05222e243c03dde4d365e6fd2e80ef63270d7a9e84b16dfb113e18785167392"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/EnvioUpdateRequest.java",
+    "lineas": 8,
+    "sha256": "ec760b61008e70c4c5dd8f49f51f526e6533c3f94c43b08eb732a3b00a48e282"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/FacturaRequest.java",
+    "lineas": 8,
+    "sha256": "857ebaa0c81cd334eff8650eda74bec79b9f450c6a2378cc8a8b62287019ec9a"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/FacturaResponse.java",
+    "lineas": 17,
+    "sha256": "5a54f13d3c3f44943f9ad2cc847b0ce77c8c9b55a162f0ceb7ff9cbfdd0f34a6"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/OrdenVentaRequest.java",
+    "lineas": 21,
+    "sha256": "dc5c457700cccc1fc22edfa6a4e3ff00856d88d8b6f6da1fee68dc7ef0d34bad"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/OrdenVentaResponse.java",
+    "lineas": 25,
+    "sha256": "2ac3f747376fab81b17783c29a81a03294a2bfb2f7d17c0006b7a540940c4de9"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/PagoClienteRequest.java",
+    "lineas": 15,
+    "sha256": "6320bf87849a71d3801fadcacd9b2269ef63947f28176165eb02dead9d79d0da"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/PagoClienteResponse.java",
+    "lineas": 15,
+    "sha256": "563c3392e70eddaa6c0a0e07fb7f013947875b288e591e4c4f84533f65f56568"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/RemisionRequest.java",
+    "lineas": 12,
+    "sha256": "0a93b06d5dd9201b1e66d8f9efb99cb40cb84154bea502e3e5d3461829e716d9"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/api/dto/RemisionResponse.java",
+    "lineas": 12,
+    "sha256": "c8a67f2be998199bde458a7159e534c40627451282a055f9123af251486fe186"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/domain/Cotizacion.java",
+    "lineas": 59,
+    "sha256": "acab503b1b130db1531fb5f12d7a4e945fc29d438a407744435017aeaaf188ff"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/domain/DetalleCotizacion.java",
+    "lineas": 41,
+    "sha256": "f216d0c57163277c87b6abb600c75c7a89b53166aff9f7baff19522796be10b1"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/domain/DetalleOrdenVenta.java",
+    "lineas": 36,
+    "sha256": "662a4dc0de3bdf4fe9bcf9b8cc7d977aea04b1d015116084f948ca95523739a2"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/domain/EnvioTransportista.java",
+    "lineas": 46,
+    "sha256": "ed242c1268d0e383a5d85ef933d40fe55feb7df218eb58da50a673c010532c6d"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/domain/Factura.java",
+    "lineas": 63,
+    "sha256": "d3605e0dbd1a2771b4d19fff4f4345dc36ce1ba53e6c5082b71df77accf59952"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/domain/OrdenVenta.java",
+    "lineas": 107,
+    "sha256": "d49b4e02b3febf86a3b31e36da27c41f6fbf13a80a752691c5b47f6c23e6b5f8"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/domain/PagoCliente.java",
+    "lineas": 58,
+    "sha256": "929876b634add1e167af73c9abbb146ae0ee135141a0731e0a39671f8c31a253"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/domain/Remision.java",
+    "lineas": 42,
+    "sha256": "cba189e9371dc1ef822d2628ea62f446da767e0d2e4845d435c0a83a8faf5b13"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/domain/ReservaInventario.java",
+    "lineas": 47,
+    "sha256": "01991aca9d974205e5dd2ee48a9ce7d7d739ae5b9787dab1062963897639ae73"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/repository/CotizacionRepository.java",
+    "lineas": 20,
+    "sha256": "3a4d8f37dd683dbfa8e958ca92ab2caed37118c3c616f94dfff69697eb6a1a1f"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/repository/DetalleCotizacionRepository.java",
+    "lineas": 11,
+    "sha256": "8796fe9a313314d5bea1bd0ef26284d89ea6f111dcbafc6f36bcb7d11821a182"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/repository/DetalleOrdenVentaRepository.java",
+    "lineas": 11,
+    "sha256": "8c0d93625620a7cd458afc3db8580be316a7a8bbbe65645624ba9f5cd94107d4"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/repository/EnvioTransportistaRepository.java",
+    "lineas": 12,
+    "sha256": "6f49f0dd1e532e73c43868953987220057d36e87d7f0360eeff2ec111520e3c6"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/repository/FacturaRepository.java",
+    "lineas": 21,
+    "sha256": "4cb92761a49c9935e4470c01e01f833c058914816131aa4f5b34b834f1203cf2"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/repository/OrdenVentaRepository.java",
+    "lineas": 21,
+    "sha256": "e7676dfb41bd71d9a63fe3a0713f5fb906d757720ddb4f917d357d1ca00d4975"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/repository/PagoClienteRepository.java",
+    "lineas": 14,
+    "sha256": "7cde10f004644bde4654e4e97a434c1b5ae838744a6ea926a2bc049cffd7d817"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/repository/RemisionRepository.java",
+    "lineas": 13,
+    "sha256": "f74628f51096f5c1340b97bddab271be1122ac954c19d3af004f375318c7777a"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/repository/ReservaInventarioRepository.java",
+    "lineas": 11,
+    "sha256": "b5d9bfd02ab0c97eb4032554a1a84a58516774b4fcfc627fcba70b879e579258"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/service/CotizacionService.java",
+    "lineas": 192,
+    "sha256": "f3ce16a3a927986aa3c2161d5a19449e9247565e5297ea88d47d0d3d76a370d9"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/service/DespachoFacturacionService.java",
+    "lineas": 537,
+    "sha256": "7c33371992ace4076219e77a027c794dc649b87d3188dcee3cbed964aeb0f8e6"
+  },
+  {
+    "ruta": "backend/src/main/java/com/techsupply/erp/ventas/service/OrdenVentaService.java",
+    "lineas": 406,
+    "sha256": "00b37d6ae99fab56daff393841c4cde2962bc17e9590e93bd6747c9467276b13"
+  },
+  {
+    "ruta": "backend/src/main/resources/application-local.yml",
+    "lineas": 14,
+    "sha256": "d6bc8db635397ba3db70bc1cfd32b43eb4fa2e57a4c844c02bac2e4dabe6d487"
+  },
+  {
+    "ruta": "backend/src/main/resources/application-postgres.yml",
+    "lineas": 13,
+    "sha256": "6370917079b633cbcb442b34ae42ca23723d8f809a3a0f10b2ad212045ed9cbf"
+  },
+  {
+    "ruta": "backend/src/main/resources/application.yml",
+    "lineas": 24,
+    "sha256": "05907a9cee97a8f78a9f45186bd0cfaa2bba77c7f4ce20e09166493c0c779f23"
+  },
+  {
+    "ruta": "backend/src/main/resources/db/migration/V1__schema.sql",
+    "lineas": 726,
+    "sha256": "580b6a92c54b5877c45fdfcedd714e69f32d05288b739774108fe2c28d294f09"
+  },
+  {
+    "ruta": "backend/src/main/resources/db/migration/V2__nexus_mutex.sql",
+    "lineas": 3,
+    "sha256": "a8ad007e8ff82bfc840387c6295e1979be2f08d3a4dea0817038d57b59461a22"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/ErpApplicationTests.java",
+    "lineas": 13,
+    "sha256": "a2ec07d0efdf8bb8fec4d5721b4083f2f8f10a899b58fea8f1b35b469fd92fe6"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/compras/service/OrdenCompraServiceTest.java",
+    "lineas": 198,
+    "sha256": "a04117749a9ff0fcd66f54014658ac97e8441a72c723badf663e7102249386ae"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/compras/service/RecepcionServiceTest.java",
+    "lineas": 161,
+    "sha256": "5362bf24a749f5310171ab7ff2f254dc90a991b908a6c78a57f1cb0aed9aaf13"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/compras/service/RequisicionServiceTest.java",
+    "lineas": 109,
+    "sha256": "3972c691ae511bba1d81b6cd61347494eda72d66fad33a49f0569c3b37d31bc9"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/contabilidad/service/AsientoContableServiceTest.java",
+    "lineas": 174,
+    "sha256": "77f6e6ac90ad13a7445f4ba85f0f97ff17ea270cace9c067981829750aa6e239"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/contabilidad/service/CatalogoContableServiceTest.java",
+    "lineas": 156,
+    "sha256": "26f0ba59b31f6f0cf12dd73e651d1acb946f1b6731de64eefaa7e620a9c4abcc"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/contabilidad/service/ContabilidadIntegracionServiceTest.java",
+    "lineas": 152,
+    "sha256": "ee4c3dc1f38b516dd38810721d32f2b527ac74a045b96650a110407365b9ad57"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/contabilidad/service/TesoreriaContableServiceTest.java",
+    "lineas": 101,
+    "sha256": "06d3fb371a92a2c81ff6b380b5506981bdc2b52ab02ec57a77a5a360ca7c3651"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/inventario/service/ConteoAbcServiceTest.java",
+    "lineas": 169,
+    "sha256": "6a0e7599f5a4cfbb2a897bab20c00b3a485395563de24d49b4a9b74ceb6fa4fa"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/inventario/service/StockServiceTest.java",
+    "lineas": 159,
+    "sha256": "f09cf6231fa99a422906ee9ebfe3931f4758fa8a67fb6b7f82b888eb0e37fc3e"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/maestra/service/CatalogoServiceTest.java",
+    "lineas": 164,
+    "sha256": "8919f10a4282a49d6c996fa62dabc8718e0210a2fbbe54feed8bc81bcc3c1d0a"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/maestra/service/OrganizacionServiceTest.java",
+    "lineas": 113,
+    "sha256": "ee3b318a5c0aecbdb78e6240349cf8051db5c76a788cad734e4c62a086fb7d2c"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/nexus/NexusFlowIntegrationTest.java",
+    "lineas": 106,
+    "sha256": "fc08dce9c474d86c26abc2d10e5e02019d87df13387ce586698ee33de8164bf3"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/reportes/service/PdfExportServiceTest.java",
+    "lineas": 96,
+    "sha256": "c4da1f23bd1c62e9d909207a34cd286bc718c950a07fae10fd0287bf88deefaa"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/reportes/service/ReporteFinancieroServiceTest.java",
+    "lineas": 232,
+    "sha256": "3b092492d11b0b484df42185f6d3641e117f66e08715e4bf9e33ce7d800eff2f"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/reportes/service/ReporteOperativoServiceTest.java",
+    "lineas": 91,
+    "sha256": "05a21939da1783a0b4dba0523caa69c32bcc045e9e0c7425b4719a267c2bbefc"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/rrhh/service/AsistenciaVacacionesServiceTest.java",
+    "lineas": 179,
+    "sha256": "801c261b588123ce878c1863388b574fb9f7485d9dacb3ec0afb57002255e0d0"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/rrhh/service/EmpleadoServiceTest.java",
+    "lineas": 166,
+    "sha256": "eb0847a2fd8b39e238f5f53f360f17c16238977a655b2b87737ed724015a6981"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/rrhh/service/NominaServiceTest.java",
+    "lineas": 177,
+    "sha256": "e8cd7d0caa549be4da26feebcf42c91d0431169b16ab6564b081c6b3e5a8fdce"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/seguridad/service/AuthServiceTest.java",
+    "lineas": 127,
+    "sha256": "a7efde088c5a6a1d49f784292c753984bd9acb1dd0edda8a99f04b0303ba3a15"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/seguridad/service/UsuarioServiceTest.java",
+    "lineas": 206,
+    "sha256": "6368a7b2d52539748368b179bc038d259d18fae0694def68d8667b10abceeb30"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/shared/outbox/service/OutboxServiceTest.java",
+    "lineas": 123,
+    "sha256": "24ab0e5e812b5d5998eeb7ce9bc286c40066ae95802cb5a4d4b1525c49dea6f4"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/shared/security/AuthPortAdapterTest.java",
+    "lineas": 75,
+    "sha256": "2fa9820ca6ea36af1387262ba948613996a3be2b24caf3484d69154fe62a44b1"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/shared/security/JwtProviderTest.java",
+    "lineas": 25,
+    "sha256": "8a6d1ec030739f9180fac19a48e5b0a1a933d494b6b43e697791dbe3941c842e"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/shared/validation/RfcValidatorTest.java",
+    "lineas": 22,
+    "sha256": "3561ac95bbeadea3260eab4d0ae19ff1ebe13aedd6fde6ac39cbe49a133c4f15"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/shared/web/PageResponseTest.java",
+    "lineas": 24,
+    "sha256": "0db0f8a5e57c110b01b90c84d7d49bdc12458d2243ad6eb7bf337ef1bdffbfef"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/ventas/service/CotizacionServiceTest.java",
+    "lineas": 170,
+    "sha256": "39b9f6c4ac492162b7b2ac4648f07a3d25b85b3845dd0643ad5c773f94d1508c"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/ventas/service/DespachoFacturacionServiceTest.java",
+    "lineas": 162,
+    "sha256": "4b9aaf56c5dada3ea4c7a4042e0793756a7ebf7318ee375fdb66c061898d3554"
+  },
+  {
+    "ruta": "backend/src/test/java/com/techsupply/erp/ventas/service/OrdenVentaServiceTest.java",
+    "lineas": 224,
+    "sha256": "bbc176e558c4e22f2c6704361eecfd53b2165f0b072bf6f3c86aa7e113bc355b"
+  },
+  {
+    "ruta": "diagramas/README.md",
+    "lineas": 51,
+    "sha256": "b67b0e274650b65a55f02624cbf1ec57792127134e3694e3946bcd8ae8dca0e2"
+  },
+  {
+    "ruta": "diagramas/actividades/01-compras.puml",
+    "lineas": 34,
+    "sha256": "c5706f9939589a4ba6010c50fe7b6f395db762c26f3e34aab582de7409b0725c"
+  },
+  {
+    "ruta": "diagramas/actividades/02-inventario.puml",
+    "lineas": 33,
+    "sha256": "979930f6b8744b5f4f811679fa59fd5be1021199eae3bb2179d2df8f8d31d75c"
+  },
+  {
+    "ruta": "diagramas/actividades/03-ventas.puml",
+    "lineas": 35,
+    "sha256": "88bd7e4185939e38c9d628b750484f7d981fbfe1626f3c57c8db98449fab2e95"
+  },
+  {
+    "ruta": "diagramas/actividades/04-contabilidad.puml",
+    "lineas": 34,
+    "sha256": "7561ee22eb894dd7469a1b4f7adbc6c7b5a629375e89a876d2ab1de7988d10ca"
+  },
+  {
+    "ruta": "diagramas/actividades/05-personas.puml",
+    "lineas": 33,
+    "sha256": "be9302eb9681a1d7f26ed4a8875315092a2728af1f94f2e21850224672bf11d0"
+  },
+  {
+    "ruta": "diagramas/actividades/06-transversal.puml",
+    "lineas": 34,
+    "sha256": "d3523aff7b840f7db67865c045d3acec885d45f8651677c3a9815c16461143c9"
+  },
+  {
+    "ruta": "diagramas/casos-uso/00-general.puml",
+    "lineas": 47,
+    "sha256": "d4e2d05b4f369f8b27803e94316f7ee76d88456958f09a1d136f7779c13948ef"
+  },
+  {
+    "ruta": "diagramas/casos-uso/01-seguridad.puml",
+    "lineas": 32,
+    "sha256": "553da82614d377cc89356b02a2cc1b75f956ebfea9ec97d11c5a9bbd8b81c650"
+  },
+  {
+    "ruta": "diagramas/casos-uso/02-maestra.puml",
+    "lineas": 34,
+    "sha256": "3fb8e53c10bca19aac029ce220277ad1bc84e7655e181159e434742e1479133a"
+  },
+  {
+    "ruta": "diagramas/casos-uso/03-compras.puml",
+    "lineas": 45,
+    "sha256": "ad860a381f0afbcba71cb63316e425364ffcf7cb2e6d4c41c97f92fb7b529c59"
+  },
+  {
+    "ruta": "diagramas/casos-uso/04-inventario.puml",
+    "lineas": 42,
+    "sha256": "6f0cf4318ccfe3a41fd64f8727cbba082fd070318ae700e36de45e6057666bcf"
+  },
+  {
+    "ruta": "diagramas/casos-uso/05-ventas.puml",
+    "lineas": 55,
+    "sha256": "c67f43492b78c6557e6f74dfabcb71777532b4f22c27d2d3a39f1ddcaace1606"
+  },
+  {
+    "ruta": "diagramas/casos-uso/06-contabilidad.puml",
+    "lineas": 44,
+    "sha256": "145b87ef1eca7436fa0e345090b6346147d23352a99c516f4753c301b80d67fd"
+  },
+  {
+    "ruta": "diagramas/casos-uso/07-rrhh.puml",
+    "lineas": 35,
+    "sha256": "cd4b9c86ccac52e48d9946387212865a7e075b31c24185a575c7712beb14b254"
+  },
+  {
+    "ruta": "diagramas/casos-uso/08-reportes.puml",
+    "lineas": 32,
+    "sha256": "3e7ef7f5c800bd04889571559045f7713e6d6494027650281703e79603c02459"
+  },
+  {
+    "ruta": "diagramas/clases/00-mapa-global.puml",
+    "lineas": 65,
+    "sha256": "9aa67c0983b36d1452cc01d13f198861c6cf55ba38c61967a779fa6b40af2d73"
+  },
+  {
+    "ruta": "diagramas/clases/01-seguridad.puml",
+    "lineas": 50,
+    "sha256": "52af64d572b70cae48835daa9ef934f23835d18eab4124ae3da26d2b809071a6"
+  },
+  {
+    "ruta": "diagramas/clases/02-maestra.puml",
+    "lineas": 103,
+    "sha256": "58cf7a73bafbe155b5d90320396e0d2416317604fa474bff683ce55a1fdfc257"
+  },
+  {
+    "ruta": "diagramas/clases/03-compras.puml",
+    "lineas": 129,
+    "sha256": "9588cd05a2cbcc4ddf817c6bd51fdec06426a00dc72187f79714aeee884f1072"
+  },
+  {
+    "ruta": "diagramas/clases/04-inventario.puml",
+    "lineas": 77,
+    "sha256": "7946fe4d8f50278fac21c015c614a2622633f292343ff0e24b909cd3be258735"
+  },
+  {
+    "ruta": "diagramas/clases/05-ventas.puml",
+    "lineas": 118,
+    "sha256": "04ad5b670419d712626d94098ed10c969d17c529df49b92f56a3d32b6520f216"
+  },
+  {
+    "ruta": "diagramas/clases/06-contabilidad.puml",
+    "lineas": 77,
+    "sha256": "b498fbf8a34bd344a1e71390d8ae451cd3c0fe7077906b52ffcf7e8fc1619aac"
+  },
+  {
+    "ruta": "diagramas/clases/07-rrhh.puml",
+    "lineas": 114,
+    "sha256": "d8ef87acc44e4537924ecb79f73d85aabea0f383957f7fd715e63619b0c13395"
+  },
+  {
+    "ruta": "diagramas/clases/08-reportes.puml",
+    "lineas": 81,
+    "sha256": "e9d511789a011b49e2429f14d2aeee5e88d48fc2f4654d4e2189d8efc0ee0274"
+  },
+  {
+    "ruta": "diagramas/clases/09-orquestacion-nexus.puml",
+    "lineas": 71,
+    "sha256": "07d78e7e9a39627e9388f7b5edcd5671cf890ef4105291d8765e6bc67fc14531"
+  },
+  {
+    "ruta": "diagramas/componentes/01-reutilizables.puml",
+    "lineas": 57,
+    "sha256": "77ac0bccd9586ad3defd01c7420e04953ef6d7e4d0ecbdf641833e1f7efe5fb8"
+  },
+  {
+    "ruta": "diagramas/despliegue/01-local.puml",
+    "lineas": 45,
+    "sha256": "b3fbde6444ec7a7c9703c88b08aa2583a30ad9eea224202270fe45247620893b"
+  },
+  {
+    "ruta": "diagramas/despliegue/02-objetivo.puml",
+    "lineas": 37,
+    "sha256": "d68644b47e3ce7add177ee9784fae1aaf8c4c5f4b77ceb45c11750fe25316a44"
+  },
+  {
+    "ruta": "diagramas/estados/01-orden-venta.puml",
+    "lineas": 28,
+    "sha256": "878ad9471090a443cc6f3a6d6c2c5126734165a48d24f06c824bc5cbb4459694"
+  },
+  {
+    "ruta": "diagramas/estados/02-nomina.puml",
+    "lineas": 27,
+    "sha256": "63ad7fecddd9d60e2006a11e03172280c4aa7f1acb424f66fd2654562711c18b"
+  },
+  {
+    "ruta": "diagramas/estados/03-compra.puml",
+    "lineas": 27,
+    "sha256": "587236214d14b38544c0e6c786837b65f9e0d70f25bf588d481ebc3cee652e94"
+  },
+  {
+    "ruta": "diagramas/implementacion/01-componentes.puml",
+    "lineas": 30,
+    "sha256": "3255e2931465a95ce370c6f2fadc0a38c1ebef13d7b95c61df621008996bcaa1"
+  },
+  {
+    "ruta": "diagramas/implementacion/02-modulos.puml",
+    "lineas": 44,
+    "sha256": "7bf551a94c9fe06dbe1cd74be33a617c71f9aa270b47a256775842f8910745ee"
+  },
+  {
+    "ruta": "diagramas/index.html",
+    "lineas": 1,
+    "sha256": "465db9a0b24a4e7b5d0c533963ec709cf4b861fc9a257274f8127f3223a0678e"
+  },
+  {
+    "ruta": "diagramas/logica/01-capas.puml",
+    "lineas": 79,
+    "sha256": "61be940658561f45f0749f1bdee5a1109486232d20aadb4e8fb9220bce8903aa"
+  },
+  {
+    "ruta": "diagramas/logica/02-paquetes.puml",
+    "lineas": 48,
+    "sha256": "c6a65934c007afb26dc0ad7a2dba7777e6ffa41ba5df1661c1c8f25059bff740"
+  },
+  {
+    "ruta": "diagramas/procesos/01-autenticacion.puml",
+    "lineas": 43,
+    "sha256": "47a86f2de1a603dc40792caad87b309a5387b019a202532f5bdf9b4d247fd797"
+  },
+  {
+    "ruta": "diagramas/procesos/02-compra-recepcion.puml",
+    "lineas": 48,
+    "sha256": "e4b62e78f3fd20a265f9b46e5d27eb3a45408f7d5ec41d02d3e5439b34cb8176"
+  },
+  {
+    "ruta": "diagramas/procesos/03-reserva-venta.puml",
+    "lineas": 45,
+    "sha256": "22aa9c86036906146ca20560feb3c33eb0172f4d395925e9458d5cadae07237a"
+  },
+  {
+    "ruta": "diagramas/procesos/04-despacho-atomico.puml",
+    "lineas": 50,
+    "sha256": "1e30346662fa90beebd78be00f4bdc573b9be45e83ebb0eca587878d48154576"
+  },
+  {
+    "ruta": "diagramas/procesos/05-conteo.puml",
+    "lineas": 37,
+    "sha256": "566f24d9d997808fe1e09ba9dfafb4531fc5cd1401254f067d7fc59e0fee7299"
+  },
+  {
+    "ruta": "diagramas/procesos/06-nomina.puml",
+    "lineas": 44,
+    "sha256": "dfce13417629fc36d1d7b95b94160502b6d93ce118dd99b898c4959f03c120b5"
+  },
+  {
+    "ruta": "diagramas/procesos/07-reportes.puml",
+    "lineas": 43,
+    "sha256": "ee3be9bc0bc05a59c1445e2d39620a508ba1556bd84cee3925298d18ab33944a"
+  },
+  {
+    "ruta": "diagramas/procesos/08-portal.puml",
+    "lineas": 38,
+    "sha256": "1656999e5ea88c610e517a5ae6c4fa8824ec9a9c586923039eb8dc6180c18884"
+  },
+  {
+    "ruta": "docs/01-requisitos/casos-de-uso.md",
+    "lineas": 878,
+    "sha256": "a5b34f6678193a6a492dfa9587bfb40a189b67de4f4e39fc0e69a4c8b7d33426"
+  },
+  {
+    "ruta": "docs/01-requisitos/entrevistas.md",
+    "lineas": 14,
+    "sha256": "6cdf8e3881c55b809a7f33b0b4d1d99966017b4a97f0844d9efdb7f375a426d4"
+  },
+  {
+    "ruta": "docs/01-requisitos/procesos.md",
+    "lineas": 12,
+    "sha256": "4dd837a6b32fc0efa037bdf6de42a3132ecc3c988408ede5d8995287d900edb7"
+  },
+  {
+    "ruta": "docs/01-requisitos/srs.md",
+    "lineas": 52,
+    "sha256": "6666829cbb8a25a60e2c8139528c865d03e4d16f09cef61a8fc58e5d3742da52"
+  },
+  {
+    "ruta": "docs/02-vistas/despliegue.md",
+    "lineas": 13,
+    "sha256": "ff25e8ff13784229296e6bac0bf26ed4d84b0198d077703fc2969bb022678361"
+  },
+  {
+    "ruta": "docs/02-vistas/implementacion.md",
+    "lineas": 29,
+    "sha256": "3e03454c47b3fe7c598710546c62720889f9cc729e00e1419cc0f256b4c4a087"
+  },
+  {
+    "ruta": "docs/02-vistas/logica.md",
+    "lineas": 11,
+    "sha256": "8469c4ea4407077fba3ea7af77a1f9ec150c4fb38c417060b013c1b4ee684720"
+  },
+  {
+    "ruta": "docs/02-vistas/mapa-clases-codigo.md",
+    "lineas": 67,
+    "sha256": "87aee7c15a790b2722e5deb087b870cdcc2a45142bafc10140187f5665d45e91"
+  },
+  {
+    "ruta": "docs/02-vistas/procesos.md",
+    "lineas": 16,
+    "sha256": "f81b33a587d829a04e5cc221176bf03c893b47e4daedfd861e2e15eb5c60b09f"
+  },
+  {
+    "ruta": "docs/03-componentes/componentes.md",
+    "lineas": 21,
+    "sha256": "4d88e9c2faa243d1aebdfef22d2eb5895839bfde3297912eddc2aa1eda0e2ea0"
+  },
+  {
+    "ruta": "docs/04-arquitectura/adr.md",
+    "lineas": 17,
+    "sha256": "cf124155589fe26125c48a558e553d1bf131c563c224777db6e4beb1c01459fb"
+  },
+  {
+    "ruta": "docs/04-arquitectura/sad.md",
+    "lineas": 41,
+    "sha256": "a1963ef8c84e387713863bbf4cdee488664eaf4524b1c39d26a0ca5febb4b528"
+  },
+  {
+    "ruta": "docs/README.md",
+    "lineas": 17,
+    "sha256": "ef6c95c3a59f6431948fcc92576b0585d47e70ffa4f79cdde65dafbc6d457f89"
+  },
+  {
+    "ruta": "docs/analisis-sistema.md",
+    "lineas": 22,
+    "sha256": "2e767012d94d7ed032f42e928f52513c92878910afbd6f5b6c7f9e862d220fdd"
+  },
+  {
+    "ruta": "docs/catalogo-codigo.md",
+    "lineas": 287,
+    "sha256": "23e2fb83e9e60d4c43999889c60edad7c7ed9b58532fcffb3df4202a1eff993a"
+  },
+  {
+    "ruta": "docs/evidencia/pruebas-java.json",
+    "lineas": 276,
+    "sha256": "cdd0b204a1ed1555a7f79bd5b5c4bfa247533b862e395f4ecca0e151afeb9465"
+  },
+  {
+    "ruta": "docs/indice-diagramas.json",
+    "lineas": 174,
+    "sha256": "ec14cd64cc88ad88653dc3b84fec28fe97c9380f0085f3b3137043b23e5ff77e"
+  },
+  {
+    "ruta": "docs/manual-tecnico.md",
+    "lineas": 59,
+    "sha256": "8ec95772c0fe9cac1c30a5e1903c8d3fb03c90c083c041c87fa259281e89cbc5"
+  },
+  {
+    "ruta": "docs/manual-usuario.md",
+    "lineas": 90,
+    "sha256": "4d23bc5ee962978fa8b51ae4fb47869b26916a3b0ac12cf3c24a979c77778697"
+  },
+  {
+    "ruta": "docs/presentacion.md",
+    "lineas": 21,
+    "sha256": "920df10f929f06c86581e29c4193e61234ffd886433f268f651238fb43a8e384"
+  },
+  {
+    "ruta": "docs/propuesta.md",
+    "lineas": 24,
+    "sha256": "fd7a54ca622d59827db6de89690b63d796242ce74d8ed899542d576397a0ec0f"
+  },
+  {
+    "ruta": "docs/pruebas.md",
+    "lineas": 49,
+    "sha256": "6320d6be326b6665de1996236756165bc975d301e5cce878c324888aaa7cc361"
+  },
+  {
+    "ruta": "docs/trazabilidad.md",
+    "lineas": 62,
+    "sha256": "0fae63b23ca0acac746fcc53ff1f92bc1c1c450b8b7006e04b5233550b47b305"
+  },
+  {
+    "ruta": "frontend/index.html",
+    "lineas": 1,
+    "sha256": "8e0e7274634d561ab877954e9f068e5ed938087665c0ffbe840f13dba459252e"
+  },
+  {
+    "ruta": "frontend/package-lock.json",
+    "lineas": 3013,
+    "sha256": "7fcfbbb89f3eee8f0aa5b8c02539ce2bd8d43055f3da70c250f9f3baa1464a06"
+  },
+  {
+    "ruta": "frontend/package.json",
+    "lineas": 28,
+    "sha256": "92ac56718c751257dcf37fb5a4066dbc5185adbeaa87c578003910fa53ece4b0"
+  },
+  {
+    "ruta": "frontend/src/App.tsx",
+    "lineas": 127,
+    "sha256": "c209383e8bb104d88ee8f68ff6b73a472a8f40785ad31a597f4a994639aa1e90"
+  },
+  {
+    "ruta": "frontend/src/api/client.ts",
+    "lineas": 44,
+    "sha256": "009fbfe31f4976799aa0e581c6da310719909d5500d021a8fa540aac72c0807e"
+  },
+  {
+    "ruta": "frontend/src/api/compras.ts",
+    "lineas": 145,
+    "sha256": "6df18b10426c9afcbf63b6de57e73ecdb7216ca8619612f89f322eaf52a15317"
+  },
+  {
+    "ruta": "frontend/src/api/contabilidad.ts",
+    "lineas": 162,
+    "sha256": "204ba341046c24c6ca12cf378cd7d6a2080f657c99fa240a1a13959b0a29f177"
+  },
+  {
+    "ruta": "frontend/src/api/inventario.ts",
+    "lineas": 109,
+    "sha256": "f1a0a1cb036bea7454769a138623b3ccbc690b4a328bfb2eddb98d286ad31cfa"
+  },
+  {
+    "ruta": "frontend/src/api/maestra.ts",
+    "lineas": 242,
+    "sha256": "a0216f341a59c92c1cedb5bc0752094a2aa39b707e6d7bcc446a0310e40d505a"
+  },
+  {
+    "ruta": "frontend/src/api/reportes.ts",
+    "lineas": 140,
+    "sha256": "77afefe4787f6d22beab5d631c5829ec6a5f87df4a642559512528527f734638"
+  },
+  {
+    "ruta": "frontend/src/api/rrhh.ts",
+    "lineas": 132,
+    "sha256": "6dc9577b2333c376a2146e9183ee2683068e87b888c6c693f76d0c9522f8f857"
+  },
+  {
+    "ruta": "frontend/src/api/ventas.ts",
+    "lineas": 176,
+    "sha256": "99023488040f21c7cd39c1e41fa4028b08ba1f78a8aed5c577bf0fe64d2ef434"
+  },
+  {
+    "ruta": "frontend/src/components/Layout.tsx",
+    "lineas": 10,
+    "sha256": "96cbca7d12b91dd6ae614d2caca4ca1d1ee27fef0127c0c6ed2e911823d9795b"
+  },
+  {
+    "ruta": "frontend/src/context/AuthContext.tsx",
+    "lineas": 56,
+    "sha256": "b16bdb90a10fff834c9945d75bcf59b28cdd80a3f1461ac96f0800b518b951c0"
+  },
+  {
+    "ruta": "frontend/src/main.tsx",
+    "lineas": 5,
+    "sha256": "072cb0ebc0d35ffa0cf4594ccfb36b696612398adfd1b50cf602b90a6cab39b5"
+  },
+  {
+    "ruta": "frontend/src/pages/BitacoraPage.tsx",
+    "lineas": 116,
+    "sha256": "ef34d140c4ee10dc1feab2d90734adcdd3c85fdfbbd29bada13131c1d51f79fc"
+  },
+  {
+    "ruta": "frontend/src/pages/CatalogosPage.tsx",
+    "lineas": 844,
+    "sha256": "def6717b603ce89c15e24c6635155046a7720b67c56870662b83425dd4640a8c"
+  },
+  {
+    "ruta": "frontend/src/pages/ComprasPage.tsx",
+    "lineas": 744,
+    "sha256": "7d4d9d99ce857ae03a99c5e12a20d0cee50a86c944da2d7159882cc04972d9e2"
+  },
+  {
+    "ruta": "frontend/src/pages/ContabilidadPage.tsx",
+    "lineas": 585,
+    "sha256": "0e3713ade4a3baeb5c8c0699fb6dca710fb8677cb34cae71d75aefac929f1d28"
+  },
+  {
+    "ruta": "frontend/src/pages/DashboardPage.tsx",
+    "lineas": 16,
+    "sha256": "c66d1ce0db1161d6a70307138501953defcb1cdc2ade3fa179979c75f6481dc0"
+  },
+  {
+    "ruta": "frontend/src/pages/EstructuraPage.tsx",
+    "lineas": 686,
+    "sha256": "4d98466c7d8df1addda140fb6b50e021168b602a75d3dc3ce6d6cf56fda47672"
+  },
+  {
+    "ruta": "frontend/src/pages/InventarioPage.tsx",
+    "lineas": 515,
+    "sha256": "838c04f7922090dc9301563d5ed159d2c14bdadd651ffd3cd86165e0de24fad4"
+  },
+  {
+    "ruta": "frontend/src/pages/LoginPage.tsx",
+    "lineas": 9,
+    "sha256": "bb937ea96489533ebfebdb4a64c57d71cc9d38c615498053a8ba511d62276241"
+  },
+  {
+    "ruta": "frontend/src/pages/OperacionesPage.tsx",
+    "lineas": 19,
+    "sha256": "154491ec1e1b1202d8a5a0a630c3ef81fca70900a077193ed8d813305f66c398"
+  },
+  {
+    "ruta": "frontend/src/pages/ReportesPage.tsx",
+    "lineas": 362,
+    "sha256": "b58374f8f2fe5dce676ea04603918d0ac58a0a39060514c90ac4f052aaf23ed9"
+  },
+  {
+    "ruta": "frontend/src/pages/RolesPage.tsx",
+    "lineas": 163,
+    "sha256": "68747b84cf61a9288ef9aaa684633be4a281f2fe78e70708b1ee1ccc4f52de6b"
+  },
+  {
+    "ruta": "frontend/src/pages/RrhhPage.tsx",
+    "lineas": 420,
+    "sha256": "2fb8cd68366aa983098ee440d51bf1b588863cd3a560b028dc77daf9c6174583"
+  },
+  {
+    "ruta": "frontend/src/pages/UsuariosPage.tsx",
+    "lineas": 241,
+    "sha256": "235cb21f92ac23154b3ef71fdae5fe10452b3269849ef5eddd6b9b02cef72c74"
+  },
+  {
+    "ruta": "frontend/src/pages/VentasPage.tsx",
+    "lineas": 648,
+    "sha256": "5df9b44aec1890c52c91e34cb3d31251100ef6a249f987e5d31d48f1ee089b71"
+  },
+  {
+    "ruta": "frontend/src/style.css",
+    "lineas": 17,
+    "sha256": "4b4188710b715094c52a617465acd3a6513ccec8a222751976a5e627c3e2f1b8"
+  },
+  {
+    "ruta": "frontend/tsconfig.json",
+    "lineas": 25,
+    "sha256": "4e9f25b7af29dd41c13557a4e088b8eab024fa47859ce39519e4fd7e7ee55282"
+  },
+  {
+    "ruta": "frontend/vite.config.ts",
+    "lineas": 3,
+    "sha256": "8192bff8ab0aab1aa044ec9e78f52e02dd4d44d22ababa3482cdd5227818945d"
+  },
+  {
+    "ruta": "scripts/backend.sh",
+    "lineas": 8,
+    "sha256": "1bc807895fb315c84761c1bc015179a5daab05b170600bf4f3cfdc64990ccd8b"
+  },
+  {
+    "ruta": "scripts/diagramas.sh",
+    "lineas": 5,
+    "sha256": "634cbf33612dbf455a4cbc1ad60fbe7c33521f2019ea5344cf4e224bd77a261f"
+  },
+  {
+    "ruta": "scripts/verificar.sh",
+    "lineas": 9,
+    "sha256": "1dd1adc6c44d3090ecc18ba714bc51b671128229a46b0f4e7dcec845c243e80e"
+  }
+]

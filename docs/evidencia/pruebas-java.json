@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-16",
+  "java_test_runtime": "21",
+  "totals": {
+    "tests": 118,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "coverage": {
+    "INSTRUCTION": {
+      "covered": 20551,
+      "missed": 9019,
+      "percent": 69.5
+    },
+    "BRANCH": {
+      "covered": 699,
+      "missed": 768,
+      "percent": 47.65
+    },
+    "LINE": {
+      "covered": 3798,
+      "missed": 1341,
+      "percent": 73.91
+    },
+    "COMPLEXITY": {
+      "covered": 1301,
+      "missed": 1082,
+      "percent": 54.6
+    },
+    "METHOD": {
+      "covered": 1113,
+      "missed": 530,
+      "percent": 67.74
+    },
+    "CLASS": {
+      "covered": 213,
+      "missed": 13,
+      "percent": 94.25
+    }
+  },
+  "suites": [
+    {
+      "suite": "com.techsupply.erp.ErpApplicationTests",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.962
+    },
+    {
+      "suite": "com.techsupply.erp.compras.service.OrdenCompraServiceTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.553
+    },
+    {
+      "suite": "com.techsupply.erp.compras.service.RecepcionServiceTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 2.773
+    },
+    {
+      "suite": "com.techsupply.erp.compras.service.RequisicionServiceTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.025
+    },
+    {
+      "suite": "com.techsupply.erp.contabilidad.service.AsientoContableServiceTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.025
+    },
+    {
+      "suite": "com.techsupply.erp.contabilidad.service.CatalogoContableServiceTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.014
+    },
+    {
+      "suite": "com.techsupply.erp.contabilidad.service.ContabilidadIntegracionServiceTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.134
+    },
+    {
+      "suite": "com.techsupply.erp.contabilidad.service.TesoreriaContableServiceTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.098
+    },
+    {
+      "suite": "com.techsupply.erp.inventario.service.ConteoAbcServiceTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.299
+    },
+    {
+      "suite": "com.techsupply.erp.inventario.service.StockServiceTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.145
+    },
+    {
+      "suite": "com.techsupply.erp.maestra.service.CatalogoServiceTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.1
+    },
+    {
+      "suite": "com.techsupply.erp.maestra.service.OrganizacionServiceTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.169
+    },
+    {
+      "suite": "com.techsupply.erp.nexus.NexusFlowIntegrationTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 14.45
+    },
+    {
+      "suite": "com.techsupply.erp.reportes.service.PdfExportServiceTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.411
+    },
+    {
+      "suite": "com.techsupply.erp.reportes.service.ReporteFinancieroServiceTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.344
+    },
+    {
+      "suite": "com.techsupply.erp.reportes.service.ReporteOperativoServiceTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.073
+    },
+    {
+      "suite": "com.techsupply.erp.rrhh.service.AsistenciaVacacionesServiceTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.125
+    },
+    {
+      "suite": "com.techsupply.erp.rrhh.service.EmpleadoServiceTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.198
+    },
+    {
+      "suite": "com.techsupply.erp.rrhh.service.NominaServiceTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.028
+    },
+    {
+      "suite": "com.techsupply.erp.seguridad.service.AuthServiceTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.084
+    },
+    {
+      "suite": "com.techsupply.erp.seguridad.service.UsuarioServiceTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.167
+    },
+    {
+      "suite": "com.techsupply.erp.shared.outbox.service.OutboxServiceTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.105
+    },
+    {
+      "suite": "com.techsupply.erp.shared.security.AuthPortAdapterTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.016
+    },
+    {
+      "suite": "com.techsupply.erp.shared.security.JwtProviderTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.541
+    },
+    {
+      "suite": "com.techsupply.erp.shared.validation.RfcValidatorTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.008
+    },
+    {
+      "suite": "com.techsupply.erp.shared.web.PageResponseTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.004
+    },
+    {
+      "suite": "com.techsupply.erp.ventas.service.CotizacionServiceTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.222
+    },
+    {
+      "suite": "com.techsupply.erp.ventas.service.DespachoFacturacionServiceTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.647
+    },
+    {
+      "suite": "com.techsupply.erp.ventas.service.OrdenVentaServiceTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.135
+    }
+  ]
+}

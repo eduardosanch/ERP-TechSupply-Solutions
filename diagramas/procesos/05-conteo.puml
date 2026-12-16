@@ -1,0 +1,37 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor #FCFDF9
+skinparam shadowing false
+skinparam roundcorner 8
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 12
+skinparam ArrowColor #5C7950
+skinparam classBackgroundColor #F0F4E7
+skinparam classBorderColor #66805A
+skinparam packageBackgroundColor #F8FAF3
+skinparam packageBorderColor #A0B48A
+skinparam componentBackgroundColor #EAF0DC
+skinparam actorBorderColor #47653A
+skinparam usecaseBackgroundColor #EFF4E3
+skinparam sequenceParticipantBackgroundColor #E7EED9
+skinparam sequenceLifeLineBorderColor #A0B48A
+title TechSupply Nexus · Conteo cíclico y ajuste
+actor Almacen
+participant InventarioController as API
+participant ConteoAbcService as Conteo
+participant StockService as Inv
+database H2
+Almacen -> API : crear conteo con cantidades físicas
+API -> Conteo : crearConteo(request)
+Conteo -> H2 : snapshot teórico + diferencias
+Almacen -> API : ajustar conteo
+API -> Conteo : ajustarConteo(id)
+group transacción
+ Conteo -> H2 : validar estado y diferencias
+ Conteo -> Inv : registrarMovimiento(AJUSTE)
+ Inv -> H2 : validar físico >= reservado
+ Inv -> H2 : movimiento + stock + auditoría
+ Conteo -> H2 : conteo AJUSTADO
+end
+
+@enduml
